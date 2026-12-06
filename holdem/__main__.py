@@ -2,6 +2,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from .campaign import campaign
 from .match import run, verify
 from .players import CLIPlayer, DemoPlayer, PlayerError
 from .server import serve
@@ -27,6 +28,11 @@ def main():
             p.add_argument("--codex-model", required=True)
             p.add_argument("--effort", choices=["low", "medium", "high"], default="low")
             p.add_argument("--timeout", type=float, default=90)
+    p = sub.add_parser("campaign", help="Run the predeclared 30-pair, three-seed pilot")
+    p.add_argument("--out", type=Path, default=Path("runs/pilot-001"))
+    p.add_argument("--claude-model", required=True)
+    p.add_argument("--codex-model", required=True)
+    p.add_argument("--resume", action="store_true")
     p = sub.add_parser("serve", help="Serve a live match or replay, locally")
     p.add_argument("tape", nargs="?", type=Path, default=Path("web/demo.json"))
     p.add_argument("--port", type=int, default=8741)
@@ -36,7 +42,12 @@ def main():
     p.add_argument("tape", type=Path)
     args = parser.parse_args()
     try:
-        if args.command == "serve":
+        if args.command == "campaign":
+            result = campaign(
+                args.out, [args.claude_model, args.codex_model], resume=args.resume
+            )
+            print(result)
+        elif args.command == "serve":
             if args.tape.is_dir():
                 args.tape /= "match.json"
             serve(args.tape, args.port)

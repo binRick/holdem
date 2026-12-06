@@ -112,6 +112,7 @@ class CLIPlayer:
         )
 
     def decide(self, obs):
+        self.last_audit = None
         prompt = RULES + "\nOBSERVATION:\n" + json.dumps(obs)
         # No tape, repo, or match seed in this working directory. Fresh sessions prevent
         # memory of the other half of a duplicate deal. This is not an OS security boundary.
@@ -123,6 +124,7 @@ class CLIPlayer:
                     "exec",
                     "--ignore-user-config",
                     "--ephemeral",
+                    "--json",
                     "--skip-git-repo-check",
                     "-s",
                     "read-only",
@@ -181,6 +183,32 @@ class CLIPlayer:
             except OSError as e:
                 raise PlayerError(f"Cannot start {self.provider}: {e}") from e
             elapsed = time.monotonic() - start
+            self.last_audit = {
+                "provider": self.provider,
+                "model": self.model,
+                "stdout": stdout,
+                "stderr": stderr,
+                "seconds": elapsed,
+                "exit_code": proc.returncode,
+            }
+            if self.provider == "codex":
+                for line in stdout.splitlines():
+                    try:
+                        event = json.loads(line)
+                    except ValueError:
+                        continue
+                    kind = event.get("item", {}).get("type")
+                    if kind in {
+                        "command_execution",
+                        "mcp_tool_call",
+                        "web_search",
+                        "file_change",
+                        "image_view",
+                        "collab_tool_call",
+                    }:
+                        raise PlayerError(
+                            f"Tool use is forbidden in this match: {kind}"
+                        )
             if proc.returncode:
                 raise PlayerError(
                     f"{self.provider} exited {proc.returncode}: {stderr[-800:]}"

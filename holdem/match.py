@@ -10,7 +10,7 @@ from pathlib import Path
 
 from .cards import DECK, equity
 from .engine import Hand
-from .players import PlayerError
+from .players import RULES, PlayerError
 
 
 def save(path, data):
@@ -42,11 +42,21 @@ def score(hands, big=20):
     }
 
 
-def run(players, labels, models, pairs, seed, out, demo=False):
+def fingerprint():
+    root = Path(__file__).parent
+    return {
+        name: hashlib.sha256((root / name).read_bytes()).hexdigest()
+        for name in ("engine.py", "cards.py", "players.py", "match.py")
+    }
+
+
+def run(players, labels, models, pairs, seed, out, demo=False, resume=False):
     out = Path(out)
-    if out.exists():
+    if out.exists() and not resume:
         raise ValueError(f"Output already exists: {out}; choose a fresh directory")
-    out.mkdir(parents=True)
+    if resume and not (out / "checkpoint.json").exists():
+        raise ValueError("This recording has no recoverable checkpoint")
+    out.mkdir(parents=True, exist_ok=resume)
     rng = random.Random(seed)
     tape = {
         "version": 1,
@@ -70,6 +80,37 @@ def run(players, labels, models, pairs, seed, out, demo=False):
         "status": "running",
         "score": score([]),
     }
+    configuration = {
+        "pairs": pairs,
+        "seed": seed,
+        "demo": demo,
+        "labels": labels,
+        "models": models,
+        "source": fingerprint(),
+        "prompt_sha256": hashlib.sha256(RULES.encode()).hexdigest(),
+        "players": tape["players"],
+    }
+    if resume:
+        original = json.loads((out / "checkpoint.json").read_text())
+        if original != configuration:
+            raise ValueError(
+                "Resume configuration or frozen source differs from checkpoint"
+            )
+        tape = json.loads((out / "match.json").read_text())
+        if tape["status"] != "paused":
+            raise ValueError("Only a paused match can resume")
+        tape.setdefault("interruptions", []).append(
+            {
+                "at": datetime.now(timezone.utc).isoformat(),
+                "error": tape.pop("error", "unknown"),
+            }
+        )
+        tape["status"] = "running"
+    else:
+        save(out / "checkpoint.json", configuration)
+        tape["source"] = configuration["source"]
+        tape["prompt_sha256"] = configuration["prompt_sha256"]
+        tape["seed_commitment"] = hashlib.sha256(str(seed).encode()).hexdigest()
     save(out / "match.json", tape)
 
     def publish():
@@ -84,23 +125,36 @@ def run(players, labels, models, pairs, seed, out, demo=False):
             for leg in (0, 1):
                 mapping = [leg, 1 - leg]  # seat -> model
                 hand = Hand(deck, button=0)
-                record = {
-                    "number": len(tape["hands"]) + 1,
-                    "pair": pair + 1,
-                    "leg": leg + 1,
-                    "mapping": mapping,
-                    "complete": False,
-                    "runout_frames": True,
-                    "deal_order": "big-blind-first",
-                    "profit": [0, 0],
-                    "frames": [],
-                    "events": [],
-                    "deck_commitment": hashlib.sha256(
-                        " ".join(deck).encode()
-                    ).hexdigest(),
-                }
-                tape["hands"].append(record)
-                eq_cache = {}
+                number = pair * 2 + leg + 1
+                if len(tape["hands"]) >= number:
+                    record = tape["hands"][number - 1]
+                    if record["complete"]:
+                        continue
+                    if (
+                        record["deck_commitment"]
+                        != hashlib.sha256(" ".join(deck).encode()).hexdigest()
+                    ):
+                        raise ValueError("Checkpoint deck mismatch")
+                    for event in record["events"]:
+                        hand.act(event["action"], event["amount"])
+                else:
+                    record = {
+                        "number": number,
+                        "pair": pair + 1,
+                        "leg": leg + 1,
+                        "mapping": mapping,
+                        "complete": False,
+                        "runout_frames": True,
+                        "deal_order": "big-blind-first",
+                        "profit": [0, 0],
+                        "frames": [],
+                        "events": [],
+                        "deck_commitment": hashlib.sha256(
+                            " ".join(deck).encode()
+                        ).hexdigest(),
+                    }
+                    tape["hands"].append(record)
+                eq_cache = {tuple(f["board"]): f["equity"] for f in record["frames"]}
 
                 def frame(
                     caption,
@@ -127,11 +181,29 @@ def run(players, labels, models, pairs, seed, out, demo=False):
                     record["frames"].append(state)
                     publish()
 
-                frame("Blinds posted. The button acts first before the flop.")
+                if not record["frames"]:
+                    frame("Blinds posted. The button acts first before the flop.")
                 while not hand.done:
                     seat = hand.to_act
                     observation = hand.observe(seat)
-                    reply, seconds = players[mapping[seat]].decide(observation)
+                    player = players[mapping[seat]]
+                    try:
+                        reply, seconds = player.decide(observation)
+                    finally:
+                        audit = getattr(player, "last_audit", None)
+                        if audit is not None:
+                            with (out / "calls.jsonl").open("a") as log:
+                                log.write(
+                                    json.dumps(
+                                        {
+                                            "hand": number,
+                                            "seat": seat,
+                                            "decision": len(record["events"]),
+                                            **audit,
+                                        }
+                                    )
+                                    + "\n"
+                                )
                     try:
                         hand.act(reply["action"], reply["amount"])
                     except ValueError as e:
@@ -193,7 +265,7 @@ def run(players, labels, models, pairs, seed, out, demo=False):
                 )
         tape["status"] = "complete"
         tape["seed"] = seed
-    except (PlayerError, KeyboardInterrupt) as e:
+    except (Exception, KeyboardInterrupt) as e:
         tape["status"] = "paused"
         tape["error"] = str(e) or "Interrupted by operator"
         raise

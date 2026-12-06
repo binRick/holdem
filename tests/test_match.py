@@ -98,3 +98,71 @@ def test_allin_broadcast_reveals_each_street(tmp_path):
     assert [len(f["board"]) for f in runout] == [0, 3, 4, 5]
     assert frames[-1]["done"] and len(frames[-1]["board"]) == 5
     assert verify(path / "match.json") == 2
+
+
+def test_resume_preserves_accepted_decisions(tmp_path):
+    from holdem.match import fingerprint
+
+    class InterruptAfterOne:
+        def __init__(self):
+            self.calls = 0
+
+        def decide(self, obs):
+            self.calls += 1
+            if self.calls == 2:
+                raise PlayerError("temporary outage")
+            return {
+                "action": "call" if obs["legal"]["call"] else "check",
+                "amount": 0,
+                "say": "Continue.",
+            }, 0
+
+    path = tmp_path / "recoverable"
+    player = InterruptAfterOne()
+    with pytest.raises(PlayerError):
+        run([player, player], ["A", "B"], ["x", "y"], 1, 33, path)
+    partial = json.loads((path / "match.json").read_text())
+    saved = partial["hands"][0]["events"][0]
+
+    class CheckDown:
+        def decide(self, obs):
+            return {
+                "action": "call" if obs["legal"]["call"] else "check",
+                "amount": 0,
+                "say": "Continue.",
+            }, 0
+
+    tape = run(
+        [CheckDown(), CheckDown()], ["A", "B"], ["x", "y"], 1, 33, path, resume=True
+    )
+    assert tape["hands"][0]["events"][0] == saved
+    assert tape["status"] == "complete"
+    assert len(tape["interruptions"]) == 1
+    assert tape["source"] == fingerprint()
+    assert verify(path / "match.json") == 2
+    with pytest.raises(ValueError, match="configuration"):
+        run(
+            [CheckDown(), CheckDown()], ["A", "B"], ["x", "y"], 1, 34, path, resume=True
+        )
+
+
+def test_aggregate_seeds_never_pairs_unrelated_legs(tmp_path):
+    from holdem.campaign import aggregate
+    from holdem.match import save
+
+    save(
+        tmp_path / "plan.json",
+        {"seeds": [1, 2], "pairs_per_seed": 1, "models": ["a", "b"]},
+    )
+    for seed in (1, 2):
+        save(
+            tmp_path / f"seed-{seed}" / "match.json",
+            {
+                "status": "paused",
+                "score": {},
+                "hands": [{"pair": 1, "complete": True, "profit": [20, -20]}],
+            },
+        )
+    result = aggregate(tmp_path)
+    assert result["score"]["pairs"] == 0
+    assert result["completed_hands"] == 2
