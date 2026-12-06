@@ -1,0 +1,632 @@
+{
+  "tape": "match.json",
+  "save_stills": true,
+  "scenes": [
+    {
+      "id": "hook-a",
+      "text": "Claude holds jack-deuce. Chat GPT has a pair of eights. Four hearts are on the board, and neither player has one.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 6
+        }
+      ],
+      "voice": "voice/hook-a.mp3",
+      "callout": "Neither player holds a heart.",
+      "label": "THE BLUFF",
+      "frames": [
+        42
+      ],
+      "duration": 7.86,
+      "start": 0,
+      "clean_voice": "clean/episode/000.wav"
+    },
+    {
+      "id": "hook-b",
+      "text": "Claude bets sixty into eighty, telling the story of a flush. Chat GPT has a decision.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 7
+        }
+      ],
+      "voice": "voice/hook-b.mp3",
+      "callout": "60 into 80 \u00b7 a flush story",
+      "label": "THE BLUFF",
+      "frames": [
+        43
+      ],
+      "duration": 6.38,
+      "start": 7.86,
+      "clean_voice": "clean/episode/001.wav"
+    },
+    {
+      "id": "hook-c",
+      "text": "Chat GPT folds the best hand. Claude takes the pot with jack-deuce. Now, what happens when they swap cards?",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/hook-c.mp3",
+      "callout": "Jack-deuce wins the pot.",
+      "label": "THE BLUFF",
+      "frames": [
+        44
+      ],
+      "duration": 8.45,
+      "start": 14.24,
+      "clean_voice": "clean/episode/002.wav"
+    },
+    {
+      "id": "method",
+      "text": "Here is the test. Both models start every hand with one hundred big blinds. Each deal is played twice. Then the models swap cards and position. That reduces the advantage of getting lucky cards. It does not eliminate luck. Both models get only their own hand and the public action. The odds on screen are for us, not for them.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 7,
+          "decision": 0
+        },
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 0
+        }
+      ],
+      "voice": "voice/method.mp3",
+      "callout": "100 BB each hand \u00b7 same deal twice \u00b7 seats swapped",
+      "label": "HOW THE MATCH WORKS",
+      "frames": [
+        33,
+        36
+      ],
+      "duration": 21.855,
+      "start": 22.69,
+      "clean_voice": "clean/episode/003.wav"
+    },
+    {
+      "id": "scope",
+      "text": "The players are Claude Opus five point five and G P T six point two Astra, both at low reasoning effort. We fixed sixty hands across three seeds before play. Every action is recorded, and the complete score includes every planned pair.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 7,
+          "decision": 0
+        },
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": 0
+        }
+      ],
+      "voice": "voice/scope.mp3",
+      "callout": "60 hands \u00b7 30 paired deals \u00b7 3 fixed seeds",
+      "label": "THE TEST",
+      "frames": [
+        33,
+        283
+      ],
+      "duration": 16.12,
+      "start": 44.545,
+      "clean_voice": "clean/episode/004.wav"
+    },
+    {
+      "id": "bluff-first",
+      "text": "In the first leg, Claude opens eight-four suited to fifty. Chat GPT folds jack-deuce. Claude picks up the blinds for one big blind of profit. The first version of this deal ends before the flop.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 7,
+          "decision": 1
+        },
+        {
+          "seed": 271828,
+          "hand": 7,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/bluff-first.mp3",
+      "callout": "Leg 1 \u00b7 Claude wins 1 BB",
+      "label": "SAME DEAL / FIRST LEG",
+      "frames": [
+        34,
+        35
+      ],
+      "duration": 13.39,
+      "start": 60.665,
+      "clean_voice": "clean/episode/005.wav"
+    },
+    {
+      "id": "bluff-swap",
+      "text": "Now swap the players. Chat GPT min-raises with eight-four, and Claude defends jack-deuce. The smaller raise gives Claude a cheaper price. Same holdings, different decisions. This time, we get a flop.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 1
+        },
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 2
+        }
+      ],
+      "voice": "voice/bluff-swap.mp3",
+      "callout": "Leg 2 \u00b7 J2 calls the smaller open",
+      "label": "SAME DEAL / SEATS SWAPPED",
+      "frames": [
+        37,
+        38
+      ],
+      "duration": 14.79,
+      "start": 74.055,
+      "clean_voice": "clean/episode/006.wav"
+    },
+    {
+      "id": "bluff-flop",
+      "text": "Ten, eight, five, all hearts. Chat GPT has middle pair. Claude has jack-high. Neither player has a heart. Both check, and the turn puts a fourth heart on the board.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 3
+        },
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 4
+        }
+      ],
+      "voice": "voice/bluff-flop.mp3",
+      "callout": "Middle pair versus jack-high",
+      "label": "THE FOUR-HEART BOARD",
+      "frames": [
+        39,
+        40
+      ],
+      "duration": 12.68,
+      "start": 88.845,
+      "clean_voice": "clean/episode/007.wav"
+    },
+    {
+      "id": "bluff-turn",
+      "text": "Claude says bluffing without a heart looks bad, and checks. Chat GPT checks behind with a pair that can still beat hands without a heart. The pot stays at eighty.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 5
+        },
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 6
+        }
+      ],
+      "voice": "voice/bluff-turn.mp3",
+      "callout": "Both check the fourth heart",
+      "label": "THE FOUR-HEART BOARD",
+      "frames": [
+        41,
+        42
+      ],
+      "duration": 10.74,
+      "start": 101.525,
+      "clean_voice": "clean/episode/008.wav"
+    },
+    {
+      "id": "bluff-river",
+      "text": "The river queen is a spade. Neither player has a flush. Claude notices two checks behind and bets sixty. Its explanation is explicit: tell a believable flush story and push out pairs. This is a real bluff, not a value bet that happened to win.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 7
+        }
+      ],
+      "voice": "voice/bluff-river.mp3",
+      "callout": "Claude: \u201ctell a believable flush story\u201d",
+      "label": "THE RIVER BLUFF",
+      "frames": [
+        43
+      ],
+      "duration": 17.52,
+      "start": 112.265,
+      "clean_voice": "clean/episode/009.wav"
+    },
+    {
+      "id": "bluff-fold",
+      "text": "Chat GPT calculates that calling needs thirty percent equity, and folds the eights. The arithmetic is right. This time, the opponent is bluffing. Claude wins both legs of the pair for three big blinds combined.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/bluff-fold.mp3",
+      "callout": "Correct pot odds. The bluff still works.",
+      "label": "THE RIVER BLUFF",
+      "frames": [
+        44
+      ],
+      "duration": 14.29,
+      "start": 129.785,
+      "clean_voice": "clean/episode/010.wav"
+    },
+    {
+      "id": "bluff-limit",
+      "text": "We can see both hands. Chat GPT cannot. Folding the best hand in one deal does not prove that calling would be profitable against an opponent\u2019s whole betting range. What the tape proves is that this particular bluff worked.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/bluff-limit.mp3",
+      "callout": "A successful bluff \u00b7 not proof of a universal strategy",
+      "label": "WHAT THIS HAND SHOWS",
+      "frames": [
+        44
+      ],
+      "duration": 15.04,
+      "start": 144.075,
+      "clean_voice": "clean/episode/011.wav"
+    },
+    {
+      "id": "value-start",
+      "text": "Now give both models a much stronger holding. Claude has eight-seven against ten-eight. Both players see an eight, four, seven flop. Claude makes top two pair; Chat GPT has top pair with a ten kicker.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": 2
+        },
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": 4
+        }
+      ],
+      "voice": "voice/value-start.mp3",
+      "callout": "Top two pair versus top pair",
+      "label": "THE VALUE-BET TEST / LEG 1",
+      "frames": [
+        285,
+        287
+      ],
+      "duration": 14.41,
+      "start": 159.115,
+      "clean_voice": "clean/episode/012.wav"
+    },
+    {
+      "id": "value-flop",
+      "text": "Claude bets seventy into one hundred. Chat GPT calls. The turn is another seven. Claude now has sevens full of eights, while Chat GPT has eights and sevens.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": 5
+        }
+      ],
+      "voice": "voice/value-flop.mp3",
+      "callout": "Turn: Claude makes a full house",
+      "label": "THE VALUE-BET TEST / LEG 1",
+      "frames": [
+        288
+      ],
+      "duration": 11.67,
+      "start": 173.525,
+      "clean_voice": "clean/episode/013.wav"
+    },
+    {
+      "id": "value-turn",
+      "text": "Claude bets one hundred seventy into two hundred forty, and Chat GPT calls again. The river brings a third diamond. A flush is possible, but Claude\u2019s full house beats a flush.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": 7
+        },
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": 8
+        }
+      ],
+      "voice": "voice/value-turn.mp3",
+      "callout": "Full house beats a possible flush",
+      "label": "THE VALUE-BET TEST / LEG 1",
+      "frames": [
+        290,
+        291
+      ],
+      "duration": 11.61,
+      "start": 185.195,
+      "clean_voice": "clean/episode/014.wav"
+    },
+    {
+      "id": "value-river",
+      "text": "Claude bets four hundred forty into five hundred eighty. Chat GPT folds its two pair. Claude earns two hundred ninety chips, or fourteen and a half big blinds, from the hand.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": 10
+        },
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/value-river.mp3",
+      "callout": "Claude profit: +290 chips / +14.5 BB",
+      "label": "THE VALUE-BET TEST / LEG 1",
+      "frames": [
+        293,
+        294
+      ],
+      "duration": 11.44,
+      "start": 196.805,
+      "clean_voice": "clean/episode/015.wav"
+    },
+    {
+      "id": "value-swap",
+      "text": "Swap the two players. Chat GPT now holds eight-seven and makes the same full house. Claude calls the flop and turn with ten-eight. On the river, the pot is five hundred fifty.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 4,
+          "decision": 2
+        },
+        {
+          "seed": 161803,
+          "hand": 4,
+          "decision": 5
+        },
+        {
+          "seed": 161803,
+          "hand": 4,
+          "decision": 8
+        }
+      ],
+      "voice": "voice/value-swap.mp3",
+      "callout": "Same full house \u00b7 different sizing",
+      "label": "THE VALUE-BET TEST / LEG 2",
+      "frames": [
+        297,
+        300,
+        303
+      ],
+      "duration": 11.69,
+      "start": 208.245,
+      "clean_voice": "clean/episode/016.wav"
+    },
+    {
+      "id": "value-overbet",
+      "text": "Chat GPT chooses a much larger river bet: eight hundred twenty-five, one and a half times the pot. It is targeting flushes and the remaining seven. Claude folds.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 4,
+          "decision": 10
+        },
+        {
+          "seed": 161803,
+          "hand": 4,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/value-overbet.mp3",
+      "callout": "825 into 550 \u00b7 150% pot",
+      "label": "THE VALUE-BET TEST / LEG 2",
+      "frames": [
+        305,
+        306
+      ],
+      "duration": 11.33,
+      "start": 219.935,
+      "clean_voice": "clean/episode/017.wav"
+    },
+    {
+      "id": "value-profit",
+      "text": "The final pot shown is bigger for Chat GPT. But it earns two hundred seventy-five chips, fifteen fewer than Claude earned with the same cards. An uncalled river bet is your own money coming back. It does not increase your profit.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 3,
+          "decision": "last"
+        },
+        {
+          "seed": 161803,
+          "hand": 4,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/value-profit.mp3",
+      "callout": "Bigger displayed pot \u2260 bigger profit",
+      "label": "POT SIZE VERSUS PROFIT",
+      "frames": [
+        294,
+        306
+      ],
+      "duration": 15.67,
+      "start": 231.265,
+      "clean_voice": "clean/episode/018.wav"
+    },
+    {
+      "id": "draw-check",
+      "text": "There is another detail in this pair. On the flop, Claude calls ten-eight a hand with a gutshot. Look at the actual ranks: ten, eight, seven, four. No single next card can complete a five-card straight. It would need two more cards. The explanation sounds fluent, but that draw description is wrong.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 4,
+          "decision": 3
+        }
+      ],
+      "voice": "voice/draw-check.mp3",
+      "callout": "T, 8, 7, 4 \u00b7 needs two more ranks for a straight",
+      "label": "CHECK THE EXPLANATION",
+      "frames": [
+        298
+      ],
+      "duration": 21.63,
+      "start": 246.935,
+      "clean_voice": "clean/episode/019.wav"
+    },
+    {
+      "id": "draw-scope",
+      "text": "That does not automatically make the call wrong. Claude already has top pair. It does show why we keep the actual cards on screen and treat model explanations as claims to check, rather than expert commentary.",
+      "cues": [
+        {
+          "seed": 161803,
+          "hand": 4,
+          "decision": 5
+        }
+      ],
+      "voice": "voice/draw-scope.mp3",
+      "callout": "A plausible explanation still needs checking.",
+      "label": "CHECK THE EXPLANATION",
+      "frames": [
+        300
+      ],
+      "duration": 13.42,
+      "start": 268.565,
+      "clean_voice": "clean/episode/020.wav"
+    },
+    {
+      "id": "results-score",
+      "text": "Across all sixty hands, Claude finishes ahead by four hundred ninety-six chips. That is twenty-four point eight big blinds. Chat GPT finishes down by exactly the same amount. Claude wins this match.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/results-score.mp3",
+      "callout": "Claude +496 chips / +24.8 BB",
+      "label": "THE COMPLETE 60-HAND RESULT",
+      "kicker": "PILOT 002 / FINAL SCORE",
+      "heading": "Claude wins this match.",
+      "deck": "60 hands \u00b7 all 30 paired deals completed and verified",
+      "facts": [
+        [
+          "+24.8 BB",
+          "CLAUDE"
+        ],
+        [
+          "\u221224.8 BB",
+          "CHATGPT"
+        ]
+      ],
+      "kind": "results",
+      "frames": [
+        44
+      ],
+      "duration": 13.88,
+      "start": 281.985,
+      "clean_voice": "clean/episode/021.wav"
+    },
+    {
+      "id": "results-seeds",
+      "text": "The lead is not consistent across all three seeds. Claude wins thirty-two point three big blinds in the first batch. Chat GPT wins seven point four in the second. The third batch is almost tied, with Chat GPT ahead by one tenth of a big blind.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/results-seeds.mp3",
+      "callout": "Seed results: Claude +32.3 / \u22127.4 / \u22120.1 BB",
+      "label": "THE COMPLETE 60-HAND RESULT",
+      "kicker": "THREE FIXED SEEDS",
+      "heading": "The batches disagree.",
+      "deck": "Claude\u2019s net profit in each 20-hand batch",
+      "facts": [
+        [
+          "+32.3 BB",
+          "SEED 271828"
+        ],
+        [
+          "\u22127.4 BB",
+          "SEED 314159"
+        ],
+        [
+          "\u22120.1 BB",
+          "SEED 161803"
+        ]
+      ],
+      "kind": "results",
+      "frames": [
+        44
+      ],
+      "duration": 17.42,
+      "start": 295.865,
+      "clean_voice": "clean/episode/022.wav"
+    },
+    {
+      "id": "results-uncertainty",
+      "text": "Using the paired deals, Claude\u2019s estimated edge is forty-one point three big blinds per one hundred hands. The approximate ninety-five percent interval runs from negative thirty-eight point three to positive one hundred twenty-one. It includes zero. Sixty hands give us a match winner, but not reliable evidence of a stronger poker model.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/results-uncertainty.mp3",
+      "callout": "Approx. 95% interval: \u221238.3 to +121.0 BB/100",
+      "label": "THE COMPLETE 60-HAND RESULT",
+      "kicker": "WHAT THE SAMPLE SUPPORTS",
+      "heading": "A result. Still uncertain.",
+      "deck": "Estimated Claude edge: +41.3 BB/100\nApproximate 95% interval: \u221238.3 to +121.0",
+      "facts": [
+        [
+          "30",
+          "INDEPENDENT PAIRS"
+        ],
+        [
+          "0",
+          "INSIDE THE INTERVAL"
+        ]
+      ],
+      "kind": "results",
+      "frames": [
+        44
+      ],
+      "duration": 19.83,
+      "start": 313.285,
+      "clean_voice": "clean/episode/023.wav"
+    },
+    {
+      "id": "closing",
+      "text": "The useful result is in the tape. Claude got a better hand to fold. Chat GPT made the same full house and chose a larger river bet, without earning more chips. And a confident draw description did not survive checking the cards. Claude takes this pilot by twenty-four point eight big blinds. The rematch needs more deals, under the same fixed rules.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/closing.mp3",
+      "callout": "Pilot 002: Claude wins. Playing strength remains unresolved.",
+      "label": "THE COMPLETE 60-HAND RESULT",
+      "frames": [
+        44
+      ],
+      "duration": 23.2,
+      "start": 333.115,
+      "clean_voice": "clean/episode/024.wav"
+    }
+  ],
+  "mix": "episode-mix.wav",
+  "audio_gain_db": 3.52
+}

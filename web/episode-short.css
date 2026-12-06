@@ -1,0 +1,152 @@
+body.short {
+  width: 540px;
+  height: 960px;
+  overflow: hidden;
+}
+.short main {
+  width: 540px;
+  max-width: none;
+  padding: 0 !important;
+}
+.short #broadcast {
+  height: 960px;
+  width: 540px;
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+}
+.short .transport {
+  display: none;
+}
+.short .broadcast-head {
+  height: 50px;
+  flex-shrink: 0;
+  padding: 0 16px;
+  font-size: 8px;
+}
+.short .broadcast-head .lab-small {
+  font-size: 11px;
+}
+.short .badge {
+  font-size: 7px;
+}
+.short .arena {
+  flex: 1;
+  min-height: 0;
+  grid-template-columns: 1fr 1fr !important;
+  grid-template-rows: 390px 265px;
+  align-content: center;
+  align-items: stretch;
+  padding: 18px 16px !important;
+  gap: 18px 16px !important;
+}
+.short .table-column {
+  grid-column: 1/3;
+  grid-row: 1;
+}
+.short .table-rail {
+  height: 278px !important;
+}
+.short .felt {
+  padding-top: 22px !important;
+}
+.short .table-topline {
+  font-size: 10px !important;
+  margin-bottom: 14px;
+}
+.short .table-topline span:last-child {
+  font-size: 9px !important;
+}
+.short .pot strong {
+  font-size: 34px;
+}
+.short .board .card {
+  width: 54px !important;
+  height: 74px !important;
+}
+.short .board .card .rank {
+  font-size: 18px;
+}
+.short .board .card .suit {
+  font-size: 32px !important;
+}
+.short .board-labels {
+  width: 298px !important;
+}
+.short .board-labels span:first-child {
+  width: 176px !important;
+}
+.short .board-labels span:nth-child(n + 2) {
+  width: 61px !important;
+}
+.short .player-panel {
+  padding: 17px !important;
+  min-height: 0 !important;
+}
+.short .player-name {
+  font-size: 28px;
+  margin-top: 0;
+}
+.short .model-name {
+  font-size: 9px;
+}
+.short .hole-cards {
+  margin: 15px 0;
+}
+.short .hole-cards .card {
+  width: 56px;
+  height: 78px;
+}
+.short .quote {
+  display: none;
+}
+.short .stack-value {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+.short .decision-pill {
+  font-size: 10px;
+}
+.short .stack-label {
+  font-size: 9px;
+}
+.short .street-strip span {
+  font-size: 9px;
+}
+.short .hand-caption {
+  font-size: 15px !important;
+}
+.short .broadcast-bottom {
+  padding: 0 18px 0;
+  flex-shrink: 0;
+}
+.short .equity-label {
+  font-size: 7px;
+}
+.short .equity-line {
+  font-size: 13px;
+}
+.short .broadcast-footer {
+  height: 32px;
+  font-size: 7px;
+}
+.short .episode-label {
+  top: 68px;
+  left: 18px;
+  font-size: 11px;
+}
+.short .episode-callout {
+  left: 18px;
+  right: 18px;
+  bottom: 104px;
+  font-size: 17px;
+  padding: 10px 14px;
+}
+.short .episode-overlay {
+  display: none !important;
+}
+
+.short .table-topline {
+  visibility: hidden;
+}

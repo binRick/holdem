@@ -24,7 +24,7 @@ Exactly one JSON object with exactly three keys:
 
 A match consists of N duplicate pairs, two cash hands per pair. Each hand starts with 2,000 chips per seat and blinds 10 / 20. Seat zero is button/small blind. On leg one Claude is seat zero; on leg two ChatGPT is seat zero. A seeded shuffle makes a deck for each pair, and the same deck is reused for both legs. The draw order is fixed by seat, including burns. Reset stacks prevent first-leg outcomes affecting the second leg's effective stack.
 
-Each decision uses a fresh process/session with only this hand's public history. Neither player receives cross-hand memory. No results from one leg are revealed to the other. The model IDs and shared effort/timeout are set by the operator and saved in the recording. A timeout or invalid reply pauses the whole match without awarding a result for the incomplete hand. There is no automatic resume in version 1.
+Each decision uses a fresh process/session with only this hand's public history. Neither player receives cross-hand memory. No results from one leg are revealed to the other. The model IDs and shared effort/timeout are set by the operator and saved in the recording. A timeout or invalid reply pauses the whole match without awarding a result for the incomplete hand. A paused campaign can resume from its last accepted decision when the original configuration and frozen source hashes match; accepted decisions are not replayed to the model or replaced.
 
 The engine evaluates the best five-card hand from seven. Suits do not break ties. Split pots are divided equally; an odd chip, if any, goes to the non-button. No rake, antes, buy-ins, elimination, or real money.
 

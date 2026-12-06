@@ -34,7 +34,9 @@ def main():
     p.add_argument("--codex-model", required=True)
     p.add_argument("--resume", action="store_true")
     p = sub.add_parser("serve", help="Serve a live match or replay, locally")
-    p.add_argument("tape", nargs="?", type=Path, default=Path("web/demo.json"))
+    p.add_argument(
+        "tape", nargs="?", type=Path, default=Path("results/pilot-002/match.json")
+    )
     p.add_argument("--port", type=int, default=8741)
     p = sub.add_parser(
         "verify", help="Replay every action and verify recorded game states"

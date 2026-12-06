@@ -1,0 +1,126 @@
+.episode-kicker {
+  color: #d3b574;
+  font:
+    14px ui-monospace,
+    monospace;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.episode-title {
+  font:
+    70px Georgia,
+    serif;
+  line-height: 1.1;
+  color: #f1eedc;
+  margin: 20px 0;
+}
+.episode-deck {
+  font:
+    25px/1.5 Arial,
+    sans-serif;
+  color: #c6cfc0;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.episode-overlay {
+  position: absolute;
+  inset: 110px 335px 190px;
+  z-index: 5;
+  border: 1px solid #a9956099;
+  background: #101b17ed;
+  border-radius: 16px;
+  padding: 58px 60px;
+  box-shadow: 0 30px 100px #0009;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+.episode-overlay[hidden] {
+  display: none;
+}
+.episode-facts {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin: 28px 0 10px;
+}
+.episode-fact {
+  border: 1px solid #52604b;
+  border-radius: 7px;
+  padding: 18px 25px;
+  font:
+    15px ui-monospace,
+    monospace;
+  color: #c8cdbd;
+}
+.episode-fact strong {
+  font: 38px Georgia;
+  display: block;
+  color: #d3b574;
+  margin-bottom: 8px;
+}
+.episode-callout {
+  position: absolute;
+  bottom: 126px;
+  left: 360px;
+  right: 360px;
+  border-left: 3px solid #d3b574;
+  padding: 14px 24px;
+  background: #101a16e8;
+  z-index: 4;
+  text-align: center;
+  color: #e6e7d8;
+  font:
+    22px/1.4 Georgia,
+    serif;
+  border-radius: 4px;
+}
+.episode-callout:empty {
+  display: none;
+}
+.episode-label {
+  position: absolute;
+  left: 55px;
+  top: 104px;
+  font:
+    12px ui-monospace,
+    monospace;
+  letter-spacing: 2px;
+  color: #d3b574;
+  text-transform: uppercase;
+}
+.episode-chart {
+  height: 165px;
+  margin: 16px 0 0;
+}
+.episode-chart svg {
+  width: 100%;
+  height: 100%;
+}
+.episode-score {
+  font:
+    48px ui-monospace,
+    monospace;
+  color: #d3b574;
+  margin: 18px 0 0;
+}
+.episode-subtitle {
+  position: absolute;
+  bottom: 66px;
+  left: 250px;
+  right: 250px;
+  background: #0d1514e8;
+  padding: 13px 22px;
+  text-align: center;
+  font:
+    21px Arial,
+    sans-serif;
+  color: #f3f0e4;
+  z-index: 8;
+  border-radius: 5px;
+}
+.episode-subtitle:empty {
+  display: none;
+}

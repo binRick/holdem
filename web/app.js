@@ -96,6 +96,14 @@ function render() {
       .map((x) => x.event)
       .filter((e) => e && e.seat === seat)
       .at(-1);
+  const openingBet = (event) => {
+    if (!event || event.action !== "raise") return false;
+    const index = h.frames.findIndex((frame) => frame.event === event);
+    const before = h.frames[index - 1];
+    return (
+      before && before.street === event.street && Math.max(...before.bets) === 0
+    );
+  };
   for (let seat = 0; seat < 2; seat++) {
     const model = tape.players[h.mapping[seat]],
       e = latest(seat),
@@ -103,7 +111,7 @@ function render() {
     const panel = $("player" + seat);
     panel.className = `player-panel ${h.mapping[seat] === 1 ? "blue" : ""} ${active ? "active" : ""}`;
     const action = e
-      ? `${e.action.toUpperCase()}${e.action === "raise" ? " TO " + num(e.amount) : ""}`
+      ? `${openingBet(e) ? "BET " + num(e.amount) : e.action.toUpperCase() + (e.action === "raise" ? " TO " + num(e.amount) : "")}`
       : "BLINDS POSTED";
     panel.innerHTML = `<div class="player-top"><div class="avatar">${h.mapping[seat] === 0 ? "✳" : "◎"}</div><span class="seat">${seat === f.button ? "BUTTON / SB" : "BIG BLIND"}</span></div><h2 class="player-name">${esc(model.name)}</h2><div class="model-name">${esc(model.model)}</div><div class="hole-cards">${f.holes[seat].map((c) => card(c, !visible && !f.done)).join("")}</div><div class="stack-label"><span>CHIP STACK</span><b>${f.done ? signed(f.net[seat]) : active ? "● TO ACT" : "WAITING"}</b></div><div class="stack-value">${num(f.stacks[seat])}<small>${(f.stacks[seat] / 20).toFixed(1)} BB</small></div><div class="decision-pill"><strong>${esc(action)}</strong><span>${e ? e.seconds.toFixed(1) + "s" : "—"}</span></div><p class="quote">${e ? "“" + esc(e.say) + "”" : "The cards are dealt. The experiment begins."}</p>`;
   }
@@ -119,7 +127,7 @@ function render() {
     f.bets
       .map((b, i) =>
         b && !f.done
-          ? `<span class="table-bet ${i ? "right" : "left"}"><i class="chip"></i>${num(b)}</span>`
+          ? `<span class="table-bet ${i ? "right" : "left"} ${h.mapping[i] === 1 ? "blue" : "orange"}"><i class="chip"></i>${num(b)}</span>`
           : "",
       )
       .join("") +
@@ -131,7 +139,10 @@ function render() {
         `<span class="${s === f.street ? "current" : ""}">${s.toUpperCase()}</span>`,
     )
     .join("");
-  $("caption").textContent = f.caption;
+  $("caption").textContent =
+    !f.done && openingBet(f.event)
+      ? `${tape.players[h.mapping[f.event.seat]].name} bets ${num(f.event.amount)}`
+      : f.caption;
   const showEquity = visible || f.done;
   $("eq0").textContent = showEquity ? `${f.equity[0].toFixed(1)}%` : "—";
   $("eq1").textContent = showEquity ? `${f.equity[1].toFixed(1)}%` : "—";

@@ -1,0 +1,40 @@
+{
+  "title": "Claude vs ChatGPT: Who Bluffs Better at Poker?",
+  "short_title": "Claude Bluffed ChatGPT With Jack-Deuce",
+  "thumbnail_choice": "B",
+  "thumbnail": "thumbnail.jpg",
+  "episode": "holdem-pilot-002.mp4",
+  "short": "holdem-bluff-short.mp4",
+  "visibility": "awaiting explicit upload instruction",
+  "made_for_kids": false,
+  "playlist": "Games",
+  "duration_seconds": {
+    "episode": 356.315,
+    "short": 37.266667
+  },
+  "audio_check": "Both final files clean; fixed gain steady; trimmed clip tails clean. Audio not personally listened to by the agent.",
+  "elevenlabs_credits": {
+    "speech": 2464,
+    "transcription": 108,
+    "total": 2572
+  },
+  "vidiq_title_score": {
+    "score": 95,
+    "credits": 5,
+    "context": "generic long-form; not a CTR forecast"
+  },
+  "artifacts": {
+    "holdem-pilot-002.mp4": {
+      "sha256": "eabd48a0a9e3c0a1e117fb13cf4df5e6e0638e8aa3554ef269616aa366f5b111",
+      "bytes": 17416720
+    },
+    "holdem-bluff-short.mp4": {
+      "sha256": "2d70ab4e2320c9473bae4e3275739f3febde65e8a8dc4380cf218452cd751336",
+      "bytes": 2007964
+    },
+    "thumbnail.jpg": {
+      "sha256": "5b047ceead548b2230b7866a3709c2068ff95681d107b6d64b6515ccfc4fdfe9",
+      "bytes": 140712
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "decisions": 342,
+  "models": [
+    {
+      "name": "Claude",
+      "decisions": 164,
+      "median_seconds": 3.591,
+      "actions": {
+        "raise": 72,
+        "call": 31,
+        "check": 49,
+        "fold": 12
+      },
+      "vpip_hands": 49
+    },
+    {
+      "name": "ChatGPT",
+      "decisions": 178,
+      "median_seconds": 6.3895,
+      "actions": {
+        "call": 41,
+        "check": 57,
+        "fold": 39,
+        "raise": 41
+      },
+      "vpip_hands": 43
+    }
+  ]
+}

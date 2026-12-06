@@ -1,0 +1,45 @@
+1
+00:00:00,350 --> 00:00:05,058
+Claude holds jack-deuce. Chat GPT has a
+pair of eights. Four hearts are on the
+
+2
+00:00:05,058 --> 00:00:07,110
+board, and neither player has one.
+
+3
+00:00:08,210 --> 00:00:12,924
+Claude bets sixty into eighty, telling
+the story of a flush. Chat GPT has a
+
+4
+00:00:12,924 --> 00:00:13,490
+decision.
+
+5
+00:00:14,590 --> 00:00:19,582
+Chat GPT folds the best hand. Claude
+takes the pot with jack-deuce. Now,
+
+6
+00:00:19,582 --> 00:00:21,940
+what happens when they swap cards?
+
+7
+00:00:23,040 --> 00:00:27,224
+This was one hand from a sixty-hand
+test. We played every deal twice with
+
+8
+00:00:27,224 --> 00:00:31,638
+the models swapping cards. Claude won
+the complete match by twenty-four point
+
+9
+00:00:31,638 --> 00:00:35,822
+eight big blinds, but the sample is
+still too small to settle which model
+
+10
+00:00:35,822 --> 00:00:36,510
+is stronger.

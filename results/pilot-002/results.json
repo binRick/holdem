@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "planned_hands": 60,
+  "completed_hands": 60,
+  "players": [
+    "claude-opus-5-5",
+    "gpt-6.2-astra"
+  ],
+  "score": {
+    "pairs": 30,
+    "bb100": 41.3,
+    "interval": [
+      -38.3,
+      121.0
+    ],
+    "profit": [
+      496,
+      -496
+    ]
+  },
+  "lanes": [
+    {
+      "seed": 271828,
+      "status": "complete",
+      "hands": 20,
+      "score": {
+        "pairs": 10,
+        "bb100": 161.5,
+        "interval": null,
+        "profit": [
+          646,
+          -646
+        ]
+      },
+      "error": null
+    },
+    {
+      "seed": 314159,
+      "status": "complete",
+      "hands": 20,
+      "score": {
+        "pairs": 10,
+        "bb100": -37.0,
+        "interval": null,
+        "profit": [
+          -148,
+          148
+        ]
+      },
+      "error": null
+    },
+    {
+      "seed": 161803,
+      "status": "complete",
+      "hands": 20,
+      "score": {
+        "pairs": 10,
+        "bb100": -0.5,
+        "interval": null,
+        "profit": [
+          -2,
+          2
+        ]
+      },
+      "error": null
+    }
+  ]
+}

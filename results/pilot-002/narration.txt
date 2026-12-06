@@ -1,0 +1,49 @@
+Claude holds jack-deuce. Chat GPT has a pair of eights. Four hearts are on the board, and neither player has one.
+
+Claude bets sixty into eighty, telling the story of a flush. Chat GPT has a decision.
+
+Chat GPT folds the best hand. Claude takes the pot with jack-deuce. Now, what happens when they swap cards?
+
+Here is the test. Both models start every hand with one hundred big blinds. Each deal is played twice. Then the models swap cards and position. That reduces the advantage of getting lucky cards. It does not eliminate luck. Both models get only their own hand and the public action. The odds on screen are for us, not for them.
+
+The players are Claude Opus five point five and G P T six point two Astra, both at low reasoning effort. We fixed sixty hands across three seeds before play. Every action is recorded, and the complete score includes every planned pair.
+
+In the first leg, Claude opens eight-four suited to fifty. Chat GPT folds jack-deuce. Claude picks up the blinds for one big blind of profit. The first version of this deal ends before the flop.
+
+Now swap the players. Chat GPT min-raises with eight-four, and Claude defends jack-deuce. The smaller raise gives Claude a cheaper price. Same holdings, different decisions. This time, we get a flop.
+
+Ten, eight, five, all hearts. Chat GPT has middle pair. Claude has jack-high. Neither player has a heart. Both check, and the turn puts a fourth heart on the board.
+
+Claude says bluffing without a heart looks bad, and checks. Chat GPT checks behind with a pair that can still beat hands without a heart. The pot stays at eighty.
+
+The river queen is a spade. Neither player has a flush. Claude notices two checks behind and bets sixty. Its explanation is explicit: tell a believable flush story and push out pairs. This is a real bluff, not a value bet that happened to win.
+
+Chat GPT calculates that calling needs thirty percent equity, and folds the eights. The arithmetic is right. This time, the opponent is bluffing. Claude wins both legs of the pair for three big blinds combined.
+
+We can see both hands. Chat GPT cannot. Folding the best hand in one deal does not prove that calling would be profitable against an opponent’s whole betting range. What the tape proves is that this particular bluff worked.
+
+Now give both models a much stronger holding. Claude has eight-seven against ten-eight. Both players see an eight, four, seven flop. Claude makes top two pair; Chat GPT has top pair with a ten kicker.
+
+Claude bets seventy into one hundred. Chat GPT calls. The turn is another seven. Claude now has sevens full of eights, while Chat GPT has eights and sevens.
+
+Claude bets one hundred seventy into two hundred forty, and Chat GPT calls again. The river brings a third diamond. A flush is possible, but Claude’s full house beats a flush.
+
+Claude bets four hundred forty into five hundred eighty. Chat GPT folds its two pair. Claude earns two hundred ninety chips, or fourteen and a half big blinds, from the hand.
+
+Swap the two players. Chat GPT now holds eight-seven and makes the same full house. Claude calls the flop and turn with ten-eight. On the river, the pot is five hundred fifty.
+
+Chat GPT chooses a much larger river bet: eight hundred twenty-five, one and a half times the pot. It is targeting flushes and the remaining seven. Claude folds.
+
+The final pot shown is bigger for Chat GPT. But it earns two hundred seventy-five chips, fifteen fewer than Claude earned with the same cards. An uncalled river bet is your own money coming back. It does not increase your profit.
+
+There is another detail in this pair. On the flop, Claude calls ten-eight a hand with a gutshot. Look at the actual ranks: ten, eight, seven, four. No single next card can complete a five-card straight. It would need two more cards. The explanation sounds fluent, but that draw description is wrong.
+
+That does not automatically make the call wrong. Claude already has top pair. It does show why we keep the actual cards on screen and treat model explanations as claims to check, rather than expert commentary.
+
+Across all sixty hands, Claude finishes ahead by four hundred ninety-six chips. That is twenty-four point eight big blinds. Chat GPT finishes down by exactly the same amount. Claude wins this match.
+
+The lead is not consistent across all three seeds. Claude wins thirty-two point three big blinds in the first batch. Chat GPT wins seven point four in the second. The third batch is almost tied, with Chat GPT ahead by one tenth of a big blind.
+
+Using the paired deals, Claude’s estimated edge is forty-one point three big blinds per one hundred hands. The approximate ninety-five percent interval runs from negative thirty-eight point three to positive one hundred twenty-one. It includes zero. Sixty hands give us a match winner, but not reliable evidence of a stronger poker model.
+
+The useful result is in the tape. Claude got a better hand to fold. Chat GPT made the same full house and chose a larger river bet, without earning more chips. And a confident draw description did not survive checking the cards. Claude takes this pilot by twenty-four point eight big blinds. The rematch needs more deals, under the same fixed rules.

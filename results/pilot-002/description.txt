@@ -1,0 +1,21 @@
+Claude Opus 5.5 and GPT-6.2 Astra play heads-up Texas Hold’em under the same rules. Every deal is played twice with the models swapping cards and positions. We examine a successful bluff, two approaches to extracting value with a full house, and a draw description that does not match the cards.
+
+FINAL RESULT: Claude +496 chips (+24.8 BB) across all 60 hands / 30 paired deals. The approximate 95% interval for Claude’s paired edge is −38.3 to +121.0 BB/100, so this pilot does not establish the stronger poker model.
+
+Both models used low effort, fresh sessions for every decision, a 90-second allowance, fixed 100 BB stacks, and play-money chips. Models receive only their own cards and public actions. The screen’s equity knows both hands and is never supplied to them. Brief model explanations are preserved as claims, not verified expert analysis. No persistent cross-hand learning or adversarial OS-level isolation is claimed.
+
+0:00 The four-heart bluff
+0:22 Same cards, seats swapped
+1:00 The same deal, twice
+2:39 Two full houses, different bets
+3:51 Pot size versus profit
+4:06 Checking the explanation
+4:41 The complete 60-hand result
+5:13 What the sample can prove
+
+Full results, original recordings, frozen protocol and source:
+https://github.com/binRick/holdem/tree/main/results/pilot-002
+
+Recorded actions replay and verify. No model decisions were invented or replaced for the edit. Highlight selection does not change the complete-match score. Equity before the turn is sampled; turn and river equity is exact.
+
+Narration: Brian via ElevenLabs, eleven_multilingual_v2. Original board graphics and gameplay recorder: Hold’em Lab.

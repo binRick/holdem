@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "seeds": [
+    271828,
+    314159,
+    161803
+  ],
+  "pairs_per_seed": 10,
+  "models": [
+    "claude-opus-5-5",
+    "gpt-6.2-astra"
+  ],
+  "effort": "low",
+  "timeout": 90,
+  "source": {
+    "engine.py": "051de800cfc6a9b2f3de2f434540de98e8ed1f634ad2d2adae63cb0b735ab8c6",
+    "cards.py": "280f5a0914ed501dca6723b154a4b6bea4705ef22483453385a7d8505d26c335",
+    "players.py": "c6cfe6788022ddf98b034beb082cd5e415621cdaa746906e7c142204ffe923a3",
+    "match.py": "d69226d7357d5ad22b260717b57a05a943ee590b16f989b15201a7d6d1930ea9"
+  },
+  "prompt_sha256": "2ede1c7dbfcfbfaac3a5d76f1143aa42bec7472e68b077157c1a77d0f3def7f1",
+  "stopping_rule": "Finish every planned pair; no winner-dependent stopping or seed replacement.",
+  "isolation": "Fresh sessions; redacted observations; CLI tools disabled; no OS-level adversarial isolation.",
+  "registered_at": "2026-12-06T03:49:57.528179+00:00",
+  "commit": "efde41c11ebbdd7dccf75e4dc8bb5c2d2ffd7ec9"
+}

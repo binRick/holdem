@@ -1,0 +1,395 @@
+1
+00:00:00,350 --> 00:00:05,058
+Claude holds jack-deuce. Chat GPT has a
+pair of eights. Four hearts are on the
+
+2
+00:00:05,058 --> 00:00:07,110
+board, and neither player has one.
+
+3
+00:00:08,210 --> 00:00:12,924
+Claude bets sixty into eighty, telling
+the story of a flush. Chat GPT has a
+
+4
+00:00:12,924 --> 00:00:13,490
+decision.
+
+5
+00:00:14,590 --> 00:00:19,582
+Chat GPT folds the best hand. Claude
+takes the pot with jack-deuce. Now,
+
+6
+00:00:19,582 --> 00:00:21,940
+what happens when they swap cards?
+
+7
+00:00:23,040 --> 00:00:27,874
+Here is the test. Both models start
+every hand with one hundred big blinds.
+
+8
+00:00:27,874 --> 00:00:32,515
+Each deal is played twice. Then the
+models swap cards and position. That
+
+9
+00:00:32,515 --> 00:00:37,543
+reduces the advantage of getting lucky
+cards. It does not eliminate luck. Both
+
+10
+00:00:37,543 --> 00:00:42,441
+models get only their own hand and the
+public action. The odds on screen are
+
+11
+00:00:42,441 --> 00:00:43,795
+for us, not for them.
+
+12
+00:00:44,895 --> 00:00:49,686
+The players are Claude Opus five point
+five and G P T six point two Astra,
+
+13
+00:00:49,686 --> 00:00:54,606
+both at low reasoning effort. We fixed
+sixty hands across three seeds before
+
+14
+00:00:54,606 --> 00:00:59,591
+play. Every action is recorded, and the
+complete score includes every planned
+
+15
+00:00:59,591 --> 00:00:59,915
+pair.
+
+16
+00:01:01,015 --> 00:01:05,727
+In the first leg, Claude opens eight-
+four suited to fifty. Chat GPT folds
+
+17
+00:01:05,727 --> 00:01:10,630
+jack-deuce. Claude picks up the blinds
+for one big blind of profit. The first
+
+18
+00:01:10,630 --> 00:01:13,305
+version of this deal ends before the
+flop.
+
+19
+00:01:14,405 --> 00:01:19,245
+Now swap the players. Chat GPT min-
+raises with eight-four, and Claude
+
+20
+00:01:19,245 --> 00:01:24,223
+defends jack-deuce. The smaller raise
+gives Claude a cheaper price. Same
+
+21
+00:01:24,223 --> 00:01:28,095
+holdings, different decisions. This
+time, we get a flop.
+
+22
+00:01:29,195 --> 00:01:34,699
+Ten, eight, five, all hearts. Chat GPT
+has middle pair. Claude has jack-high.
+
+23
+00:01:34,699 --> 00:01:40,346
+Neither player has a heart. Both check,
+and the turn puts a fourth heart on the
+
+24
+00:01:40,346 --> 00:01:40,775
+board.
+
+25
+00:01:41,875 --> 00:01:46,394
+Claude says bluffing without a heart
+looks bad, and checks. Chat GPT checks
+
+26
+00:01:46,394 --> 00:01:51,093
+behind with a pair that can still beat
+hands without a heart. The pot stays at
+
+27
+00:01:51,093 --> 00:01:51,515
+eighty.
+
+28
+00:01:52,615 --> 00:01:57,678
+The river queen is a spade. Neither
+player has a flush. Claude notices two
+
+29
+00:01:57,678 --> 00:02:02,125
+checks behind and bets sixty. Its
+explanation is explicit: tell a
+
+30
+00:02:02,125 --> 00:02:06,914
+believable flush story and push out
+pairs. This is a real bluff, not a
+
+31
+00:02:06,914 --> 00:02:09,035
+value bet that happened to win.
+
+32
+00:02:10,135 --> 00:02:14,891
+Chat GPT calculates that calling needs
+thirty percent equity, and folds the
+
+33
+00:02:14,891 --> 00:02:19,710
+eights. The arithmetic is right. This
+time, the opponent is bluffing. Claude
+
+34
+00:02:19,710 --> 00:02:23,325
+wins both legs of the pair for three
+big blinds combined.
+
+35
+00:02:24,425 --> 00:02:29,345
+We can see both hands. Chat GPT cannot.
+Folding the best hand in one deal does
+
+36
+00:02:29,345 --> 00:02:33,760
+not prove that calling would be
+profitable against an opponent’s whole
+
+37
+00:02:33,760 --> 00:02:38,365
+betting range. What the tape proves is
+that this particular bluff worked.
+
+38
+00:02:39,465 --> 00:02:44,574
+Now give both models a much stronger
+holding. Claude has eight-seven against
+
+39
+00:02:44,574 --> 00:02:49,683
+ten-eight. Both players see an eight,
+four, seven flop. Claude makes top two
+
+40
+00:02:49,683 --> 00:02:52,775
+pair; Chat GPT has top pair with a ten
+kicker.
+
+41
+00:02:53,875 --> 00:02:58,885
+Claude bets seventy into one hundred.
+Chat GPT calls. The turn is another
+
+42
+00:02:58,885 --> 00:03:03,965
+seven. Claude now has sevens full of
+eights, while Chat GPT has eights and
+
+43
+00:03:03,965 --> 00:03:04,445
+sevens.
+
+44
+00:03:05,545 --> 00:03:10,041
+Claude bets one hundred seventy into
+two hundred forty, and Chat GPT calls
+
+45
+00:03:10,041 --> 00:03:13,989
+again. The river brings a third
+diamond. A flush is possible, but
+
+46
+00:03:13,989 --> 00:03:16,055
+Claude’s full house beats a flush.
+
+47
+00:03:17,155 --> 00:03:21,664
+Claude bets four hundred forty into
+five hundred eighty. Chat GPT folds its
+
+48
+00:03:21,664 --> 00:03:25,932
+two pair. Claude earns two hundred
+ninety chips, or fourteen and a half
+
+49
+00:03:25,932 --> 00:03:27,495
+big blinds, from the hand.
+
+50
+00:03:28,595 --> 00:03:32,941
+Swap the two players. Chat GPT now
+holds eight-seven and makes the same
+
+51
+00:03:32,941 --> 00:03:37,593
+full house. Claude calls the flop and
+turn with ten-eight. On the river, the
+
+52
+00:03:37,593 --> 00:03:39,185
+pot is five hundred fifty.
+
+53
+00:03:40,285 --> 00:03:45,175
+Chat GPT chooses a much larger river
+bet: eight hundred twenty-five, one and
+
+54
+00:03:45,175 --> 00:03:50,129
+a half times the pot. It is targeting
+flushes and the remaining seven. Claude
+
+55
+00:03:50,129 --> 00:03:50,515
+folds.
+
+56
+00:03:51,615 --> 00:03:56,536
+The final pot shown is bigger for Chat
+GPT. But it earns two hundred seventy-
+
+57
+00:03:56,536 --> 00:04:01,456
+five chips, fifteen fewer than Claude
+earned with the same cards. An uncalled
+
+58
+00:04:01,456 --> 00:04:06,185
+river bet is your own money coming
+back. It does not increase your profit.
+
+59
+00:04:07,285 --> 00:04:12,469
+There is another detail in this pair.
+On the flop, Claude calls ten-eight a
+
+60
+00:04:12,469 --> 00:04:17,585
+hand with a gutshot. Look at the actual
+ranks: ten, eight, seven, four. No
+
+61
+00:04:17,585 --> 00:04:22,769
+single next card can complete a five-
+card straight. It would need two more
+
+62
+00:04:22,769 --> 00:04:27,815
+cards. The explanation sounds fluent,
+but that draw description is wrong.
+
+63
+00:04:28,915 --> 00:04:33,141
+That does not automatically make the
+call wrong. Claude already has top
+
+64
+00:04:33,141 --> 00:04:37,485
+pair. It does show why we keep the
+actual cards on screen and treat model
+
+65
+00:04:37,485 --> 00:04:41,235
+explanations as claims to check, rather
+than expert commentary.
+
+66
+00:04:42,335 --> 00:04:47,486
+Across all sixty hands, Claude finishes
+ahead by four hundred ninety-six chips.
+
+67
+00:04:47,486 --> 00:04:51,985
+That is twenty-four point eight big
+blinds. Chat GPT finishes down by
+
+68
+00:04:51,985 --> 00:04:55,115
+exactly the same amount. Claude wins
+this match.
+
+69
+00:04:56,215 --> 00:05:01,179
+The lead is not consistent across all
+three seeds. Claude wins thirty-two
+
+70
+00:05:01,179 --> 00:05:06,143
+point three big blinds in the first
+batch. Chat GPT wins seven point four
+
+71
+00:05:06,143 --> 00:05:11,107
+in the second. The third batch is
+almost tied, with Chat GPT ahead by one
+
+72
+00:05:11,107 --> 00:05:12,535
+tenth of a big blind.
+
+73
+00:05:13,635 --> 00:05:17,661
+Using the paired deals, Claude’s
+estimated edge is forty-one point three
+
+74
+00:05:17,661 --> 00:05:21,518
+big blinds per one hundred hands. The
+approximate ninety-five percent
+
+75
+00:05:21,518 --> 00:05:25,376
+interval runs from negative thirty-
+eight point three to positive one
+
+76
+00:05:25,376 --> 00:05:29,681
+hundred twenty-one. It includes zero.
+Sixty hands give us a match winner, but
+
+77
+00:05:29,681 --> 00:05:32,365
+not reliable evidence of a stronger
+poker model.
+
+78
+00:05:33,465 --> 00:05:38,077
+The useful result is in the tape.
+Claude got a better hand to fold. Chat
+
+79
+00:05:38,077 --> 00:05:42,817
+GPT made the same full house and chose
+a larger river bet, without earning
+
+80
+00:05:42,817 --> 00:05:47,237
+more chips. And a confident draw
+description did not survive checking
+
+81
+00:05:47,237 --> 00:05:52,170
+the cards. Claude takes this pilot by
+twenty-four point eight big blinds. The
+
+82
+00:05:52,170 --> 00:05:55,565
+rematch needs more deals, under the
+same fixed rules.

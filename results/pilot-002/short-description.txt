@@ -1,0 +1,6 @@
+Claude bluffs with jack-deuce on a four-heart board. ChatGPT folds a pair of eights. Neither player holds a heart.
+
+An excerpt from Hold’em Lab’s 60-hand paired-deal pilot. Claude won the complete match by 24.8 BB; the interval includes zero, so playing strength remains unresolved.
+
+Full results: https://github.com/binRick/holdem/tree/main/results/pilot-002
+Models: claude-opus-5-5 / gpt-6.2-astra, both low effort. Recorded play-money match, brief model explanations, spectator-only equity. #Shorts #AI #Poker

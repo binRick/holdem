@@ -1,0 +1,83 @@
+{
+  "tape": "match.json",
+  "format": "short",
+  "save_stills": true,
+  "scenes": [
+    {
+      "id": "hook-a",
+      "text": "Claude holds jack-deuce. Chat GPT has a pair of eights. Four hearts are on the board, and neither player has one.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 6
+        }
+      ],
+      "voice": "voice/hook-a.mp3",
+      "callout": "Neither player holds a heart.",
+      "label": "THE BLUFF",
+      "frames": [
+        42
+      ],
+      "duration": 7.86,
+      "start": 0,
+      "clean_voice": "clean/short/000.wav"
+    },
+    {
+      "id": "hook-b",
+      "text": "Claude bets sixty into eighty, telling the story of a flush. Chat GPT has a decision.",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": 7
+        }
+      ],
+      "voice": "voice/hook-b.mp3",
+      "callout": "60 into 80 \u00b7 a flush story",
+      "label": "THE BLUFF",
+      "frames": [
+        43
+      ],
+      "duration": 6.38,
+      "start": 7.86,
+      "clean_voice": "clean/short/001.wav"
+    },
+    {
+      "id": "hook-c",
+      "text": "Chat GPT folds the best hand. Claude takes the pot with jack-deuce. Now, what happens when they swap cards?",
+      "cues": [
+        {
+          "seed": 271828,
+          "hand": 8,
+          "decision": "last"
+        }
+      ],
+      "voice": "voice/hook-c.mp3",
+      "callout": "Jack-deuce wins the pot.",
+      "label": "THE BLUFF",
+      "frames": [
+        44
+      ],
+      "duration": 8.45,
+      "start": 14.24,
+      "clean_voice": "clean/short/002.wav"
+    },
+    {
+      "id": "short-end",
+      "text": "This was one hand from a sixty-hand test. We played every deal twice with the models swapping cards. Claude won the complete match by twenty-four point eight big blinds, but the sample is still too small to settle which model is stronger.",
+      "voice": "voice/short-end.mp3",
+      "frames": [
+        44
+      ],
+      "callout": "Claude +24.8 BB over 60 hands \u00b7 strength unresolved",
+      "label": "THE FULL 60-HAND RESULT",
+      "duration": 14.57,
+      "start": 22.69,
+      "clean_voice": "clean/short/003.wav"
+    }
+  ],
+  "mix": "short-mix.wav",
+  "audio_gain_db": 5.3,
+  "subtitles_ass": "short.ass"
+}
