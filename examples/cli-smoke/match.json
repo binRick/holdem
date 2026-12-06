@@ -1,0 +1,914 @@
+{
+  "version": 1,
+  "title": "THE HOLD\u2019EM EXPERIMENT",
+  "demo": false,
+  "players": [
+    {
+      "name": "Claude",
+      "model": "claude-opus-5-5",
+      "provider": "claude",
+      "effort": "low",
+      "timeout_seconds": 90
+    },
+    {
+      "name": "ChatGPT",
+      "model": "gpt-6.2-astra",
+      "provider": "codex",
+      "effort": "low",
+      "timeout_seconds": 90
+    }
+  ],
+  "created": "2026-12-06T03:28:34.541238+00:00",
+  "big_blind": 20,
+  "starting_stack": 2000,
+  "requested_pairs": 1,
+  "hands": [
+    {
+      "number": 1,
+      "pair": 1,
+      "leg": 1,
+      "mapping": [
+        0,
+        1
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        85,
+        -85
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            42.1,
+            57.9
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1950,
+            1980
+          ],
+          "bets": [
+            50,
+            20
+          ],
+          "pot": 70,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            42.1,
+            57.9
+          ],
+          "caption": "Claude raises to 50",
+          "event": {
+            "action": "raise",
+            "amount": 50,
+            "say": "Button with suited 9-2: open-raising small to 2.5bb; heads-up button ranges are wide and suitedness adds playability.",
+            "seat": 0,
+            "seconds": 6.857,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [
+            "3h",
+            "6h",
+            "8d"
+          ],
+          "stacks": [
+            1950,
+            1950
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 100,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            19.6,
+            80.4
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "K4 offsuit has enough equity to defend the big blind against a typical heads-up button range. Calling costs 30 into 70.",
+            "seat": 1,
+            "seconds": 7.874,
+            "street": "preflop",
+            "pot_before": 70
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [
+            "3h",
+            "6h",
+            "8d"
+          ],
+          "stacks": [
+            1950,
+            1950
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 100,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            19.6,
+            80.4
+          ],
+          "caption": "ChatGPT checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "King-high has backdoor straight and flush draws. I\u2019ll check to the preflop raiser and take a free turn if they check behind.",
+            "seat": 1,
+            "seconds": 6.086,
+            "street": "flop",
+            "pot_before": 100
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [
+            "3h",
+            "6h",
+            "8d"
+          ],
+          "stacks": [
+            1915,
+            1950
+          ],
+          "bets": [
+            35,
+            0
+          ],
+          "pot": 135,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            19.6,
+            80.4
+          ],
+          "caption": "Claude raises to 35",
+          "event": {
+            "action": "raise",
+            "amount": 35,
+            "say": "Small c-bet in position on a connected low board. 9-high with gutshot to 5-4-... no, but backdoor spade/straight equity and overcard; cheap stab takes it down often vs a checking range.",
+            "seat": 0,
+            "seconds": 3.592,
+            "street": "flop",
+            "pot_before": 100
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [
+            "3h",
+            "6h",
+            "8d",
+            "Js"
+          ],
+          "stacks": [
+            1915,
+            1915
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 170,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            13.6,
+            86.4
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The small bet gives king-high a good price against a wide button range. A heart or a five on the turn would give us a draw.",
+            "seat": 1,
+            "seconds": 8.238,
+            "street": "flop",
+            "pot_before": 135
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [
+            "3h",
+            "6h",
+            "8d",
+            "Js"
+          ],
+          "stacks": [
+            1915,
+            1915
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 170,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            13.6,
+            86.4
+          ],
+          "caption": "ChatGPT checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "The jack leaves us with king-high and no draw. Check and see whether the button bets again.",
+            "seat": 1,
+            "seconds": 8.811,
+            "street": "turn",
+            "pot_before": 170
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [
+            "3h",
+            "6h",
+            "8d",
+            "Js"
+          ],
+          "stacks": [
+            1805,
+            1915
+          ],
+          "bets": [
+            110,
+            0
+          ],
+          "pot": 280,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            13.6,
+            86.4
+          ],
+          "caption": "Claude raises to 110",
+          "event": {
+            "action": "raise",
+            "amount": 110,
+            "say": "Double-barrel with 9-high gutshot (any 7 makes the straight) plus a backdoor flush draw. The Jack turn favors the preflop raiser's range, so we apply pressure to fold out weak pairs and air.",
+            "seat": 0,
+            "seconds": 5.677,
+            "street": "turn",
+            "pot_before": 170
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [
+            "3h",
+            "6h",
+            "8d",
+            "Js"
+          ],
+          "stacks": [
+            2085,
+            1915
+          ],
+          "bets": [
+            110,
+            0
+          ],
+          "pot": 280,
+          "street": "turn",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 0,
+          "result": "Won uncontested",
+          "net": [
+            85,
+            -85
+          ],
+          "equity": [
+            13.6,
+            86.4
+          ],
+          "caption": "Claude wins 280 \u00b7 Won uncontested",
+          "event": {
+            "action": "fold",
+            "amount": 0,
+            "say": "King-high has no straight or flush draw. Against this larger turn bet, a bare bluff-catcher is too weak to continue.",
+            "seat": 1,
+            "seconds": 10.061,
+            "street": "turn",
+            "pot_before": 280
+          },
+          "sequence": 8
+        }
+      ],
+      "events": [
+        {
+          "action": "raise",
+          "amount": 50,
+          "say": "Button with suited 9-2: open-raising small to 2.5bb; heads-up button ranges are wide and suitedness adds playability.",
+          "seat": 0,
+          "seconds": 6.857,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "K4 offsuit has enough equity to defend the big blind against a typical heads-up button range. Calling costs 30 into 70.",
+          "seat": 1,
+          "seconds": 7.874,
+          "street": "preflop",
+          "pot_before": 70
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "King-high has backdoor straight and flush draws. I\u2019ll check to the preflop raiser and take a free turn if they check behind.",
+          "seat": 1,
+          "seconds": 6.086,
+          "street": "flop",
+          "pot_before": 100
+        },
+        {
+          "action": "raise",
+          "amount": 35,
+          "say": "Small c-bet in position on a connected low board. 9-high with gutshot to 5-4-... no, but backdoor spade/straight equity and overcard; cheap stab takes it down often vs a checking range.",
+          "seat": 0,
+          "seconds": 3.592,
+          "street": "flop",
+          "pot_before": 100
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The small bet gives king-high a good price against a wide button range. A heart or a five on the turn would give us a draw.",
+          "seat": 1,
+          "seconds": 8.238,
+          "street": "flop",
+          "pot_before": 135
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "The jack leaves us with king-high and no draw. Check and see whether the button bets again.",
+          "seat": 1,
+          "seconds": 8.811,
+          "street": "turn",
+          "pot_before": 170
+        },
+        {
+          "action": "raise",
+          "amount": 110,
+          "say": "Double-barrel with 9-high gutshot (any 7 makes the straight) plus a backdoor flush draw. The Jack turn favors the preflop raiser's range, so we apply pressure to fold out weak pairs and air.",
+          "seat": 0,
+          "seconds": 5.677,
+          "street": "turn",
+          "pot_before": 170
+        },
+        {
+          "action": "fold",
+          "amount": 0,
+          "say": "King-high has no straight or flush draw. Against this larger turn bet, a bare bluff-catcher is too weak to continue.",
+          "seat": 1,
+          "seconds": 10.061,
+          "street": "turn",
+          "pot_before": 280
+        }
+      ],
+      "deck_commitment": "1d64792b0a4290c3e5b942b12b4ffaf47170821086a350be428c54c61e31926e",
+      "deck": [
+        "5h",
+        "Qc",
+        "8s",
+        "2h",
+        "2c",
+        "Td",
+        "Ks",
+        "8h",
+        "Ah",
+        "7h",
+        "3c",
+        "Ad",
+        "2d",
+        "Jh",
+        "7s",
+        "Ts",
+        "Jd",
+        "6s",
+        "3d",
+        "4h",
+        "8c",
+        "As",
+        "Kd",
+        "7c",
+        "Qs",
+        "5c",
+        "9h",
+        "3s",
+        "6c",
+        "Qh",
+        "Qd",
+        "Jc",
+        "4s",
+        "Kc",
+        "Ac",
+        "9d",
+        "6d",
+        "4c",
+        "7d",
+        "5d",
+        "9c",
+        "Th",
+        "Js",
+        "Tc",
+        "8d",
+        "6h",
+        "3h",
+        "5s",
+        "9s",
+        "Kh",
+        "2s",
+        "4d"
+      ]
+    },
+    {
+      "number": 2,
+      "pair": 1,
+      "leg": 2,
+      "mapping": [
+        1,
+        0
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        20,
+        -20
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            42.1,
+            57.9
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            20,
+            20
+          ],
+          "pot": 40,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            42.1,
+            57.9
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "I'll limp 9-2 suited. Completing costs half a blind, and I'll have position after the flop.",
+            "seat": 0,
+            "seconds": 8.971,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1920
+          ],
+          "bets": [
+            20,
+            80
+          ],
+          "pot": 100,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            42.1,
+            57.9
+          ],
+          "caption": "Claude raises to 80",
+          "event": {
+            "action": "raise",
+            "amount": 80,
+            "say": "K4o in the big blind vs a limp: king-high plays fine against a limping range. Iso-raise to 4bb to take initiative and punish the limp.",
+            "seat": 1,
+            "seconds": 4.54,
+            "street": "preflop",
+            "pot_before": 40
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "2s",
+              "9s"
+            ],
+            [
+              "4d",
+              "Kh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            2020
+          ],
+          "bets": [
+            20,
+            80
+          ],
+          "pot": 100,
+          "street": "preflop",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Won uncontested",
+          "net": [
+            -20,
+            20
+          ],
+          "equity": [
+            42.1,
+            57.9
+          ],
+          "caption": "Claude wins 100 \u00b7 Won uncontested",
+          "event": {
+            "action": "fold",
+            "amount": 0,
+            "say": "Nine-deuce suited has too little high-card or straight potential to call a 4 BB raise, even in position.",
+            "seat": 0,
+            "seconds": 6.82,
+            "street": "preflop",
+            "pot_before": 100
+          },
+          "sequence": 3
+        }
+      ],
+      "events": [
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "I'll limp 9-2 suited. Completing costs half a blind, and I'll have position after the flop.",
+          "seat": 0,
+          "seconds": 8.971,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "raise",
+          "amount": 80,
+          "say": "K4o in the big blind vs a limp: king-high plays fine against a limping range. Iso-raise to 4bb to take initiative and punish the limp.",
+          "seat": 1,
+          "seconds": 4.54,
+          "street": "preflop",
+          "pot_before": 40
+        },
+        {
+          "action": "fold",
+          "amount": 0,
+          "say": "Nine-deuce suited has too little high-card or straight potential to call a 4 BB raise, even in position.",
+          "seat": 0,
+          "seconds": 6.82,
+          "street": "preflop",
+          "pot_before": 100
+        }
+      ],
+      "deck_commitment": "1d64792b0a4290c3e5b942b12b4ffaf47170821086a350be428c54c61e31926e",
+      "deck": [
+        "5h",
+        "Qc",
+        "8s",
+        "2h",
+        "2c",
+        "Td",
+        "Ks",
+        "8h",
+        "Ah",
+        "7h",
+        "3c",
+        "Ad",
+        "2d",
+        "Jh",
+        "7s",
+        "Ts",
+        "Jd",
+        "6s",
+        "3d",
+        "4h",
+        "8c",
+        "As",
+        "Kd",
+        "7c",
+        "Qs",
+        "5c",
+        "9h",
+        "3s",
+        "6c",
+        "Qh",
+        "Qd",
+        "Jc",
+        "4s",
+        "Kc",
+        "Ac",
+        "9d",
+        "6d",
+        "4c",
+        "7d",
+        "5d",
+        "9c",
+        "Th",
+        "Js",
+        "Tc",
+        "8d",
+        "6h",
+        "3h",
+        "5s",
+        "9s",
+        "Kh",
+        "2s",
+        "4d"
+      ]
+    }
+  ],
+  "status": "complete",
+  "score": {
+    "pairs": 1,
+    "bb100": 262.5,
+    "interval": null,
+    "profit": [
+      105,
+      -105
+    ]
+  },
+  "seed": 107
+}

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hold’em Lab — The AI Poker Experiment</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <a class="brand" href="/" aria-label="Hold’em Lab home"
+        ><span class="brand-mark">♠</span> HOLD’EM <b>LAB</b></a
+      ><span class="top-tag">INTELLIGENCE. UNDER PRESSURE.</span>
+      <div class="nav-right">
+        <button id="import">Open match</button
+        ><button id="cinema">Cinema view ↗</button>
+      </div>
+    </nav>
+    <main>
+      <div class="page-heading">
+        <div>
+          <div class="eyebrow">
+            THE AI POKER EXPERIMENT <span> / </span> EPISODE 001
+          </div>
+          <h1>All logic. <em>Some luck.</em></h1>
+          <p>Two language models. The same cards. Nowhere to hide.</p>
+        </div>
+        <div class="format">
+          <span class="dot"></span> HEADS-UP NO-LIMIT<span
+            >100 BB DEEP · DUPLICATE DEALS</span
+          >
+        </div>
+      </div>
+      <section id="broadcast" aria-label="Poker match broadcast">
+        <header class="broadcast-head">
+          <div>
+            <span class="lab-small">♠ HOLD’EM LAB</span
+            ><span class="slash">/</span
+            ><span id="match-label">EXHIBITION MATCH</span>
+          </div>
+          <div>
+            <span id="mode" class="badge">SIMULATED DEMO</span
+            ><span class="record-dot"></span><span id="status">REPLAY</span>
+          </div>
+        </header>
+        <div class="arena">
+          <aside id="player0" class="player-panel"></aside>
+          <div class="table-column">
+            <div class="table-topline">
+              <span id="hand-label">HAND 01</span
+              ><span id="pair-label">PAIRED DEAL 01 · LEG 1 OF 2</span>
+            </div>
+            <div class="table-wrap">
+              <div class="table-rail">
+                <div class="felt">
+                  <div class="felt-brand">
+                    HOLD’EM <span>LAB</span
+                    ><small>THE AI POKER EXPERIMENT</small>
+                  </div>
+                  <div class="pot">
+                    <span>TOTAL POT</span><strong id="pot">30</strong
+                    ><small id="pot-bb">1.5 BB</small>
+                  </div>
+                  <div id="board" class="board"></div>
+                  <div class="board-labels">
+                    <span>FLOP</span><span>TURN</span><span>RIVER</span>
+                  </div>
+                  <div id="table-bets"></div>
+                  <div id="table-message"></div>
+                </div>
+              </div>
+              <div class="table-light"></div>
+            </div>
+            <div class="street-strip" id="streets"></div>
+            <div class="hand-caption" id="caption" aria-live="polite"></div>
+          </div>
+          <aside id="player1" class="player-panel"></aside>
+        </div>
+        <div class="broadcast-bottom">
+          <div class="equity-label">
+            <span class="tiny">SHOWDOWN EQUITY</span
+            ><span id="equity-note">Both hands known · sampled</span>
+          </div>
+          <div class="equity-line">
+            <span id="eq0">50%</span>
+            <div class="equity-track"><div id="equity-fill"></div></div>
+            <span id="eq1">50%</span>
+          </div>
+          <div class="broadcast-footer">
+            <span id="bottom-context">FIXED BLINDS 10 / 20</span
+            ><span>CARDS RESET. SEATS SWAP. SKILL STAYS.</span
+            ><span id="decision-label">DECISION 0</span>
+          </div>
+        </div>
+      </section>
+      <section class="transport" aria-label="Replay controls">
+        <div class="playback">
+          <button id="prev" aria-label="Previous decision">|◀</button
+          ><button id="play" class="play" aria-label="Play replay">▶</button
+          ><button id="next" aria-label="Next decision">▶|</button>
+        </div>
+        <div class="scrubber">
+          <input
+            id="seek"
+            type="range"
+            min="0"
+            max="1"
+            value="0"
+            aria-label="Replay position"
+          />
+          <div>
+            <span id="position">DEAL</span><span id="progress-text">0 / 0</span>
+          </div>
+        </div>
+        <select id="speed" aria-label="Replay speed">
+          <option value="4000">0.5×</option>
+          <option value="2000" selected>1×</option>
+          <option value="1000">2×</option>
+          <option value="500">4×</option></select
+        ><button id="cards-toggle" aria-pressed="true">◉ Cards visible</button
+        ><button id="live">Follow live</button>
+      </section>
+      <section class="insights">
+        <div class="hand-library">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow">THE RUN OF PLAY</div>
+              <h2>Every hand has a story.</h2>
+            </div>
+            <select id="hand-filter" aria-label="Filter hands">
+              <option value="all">All hands</option>
+              <option value="big">Biggest pots</option>
+              <option value="showdown">Showdowns</option>
+            </select>
+          </div>
+          <div id="hand-list"></div>
+        </div>
+        <aside class="scorecard">
+          <div class="eyebrow">BEYOND THE HIGHLIGHTS</div>
+          <h2>Who has the edge?</h2>
+          <div id="score"></div>
+          <p id="verdict"></p>
+          <div class="method">
+            <span>↔</span>
+            <p>
+              <b>Same deal. Seats swapped.</b>Each pair gives both players the
+              same cards and position. Stacks reset to 100 BB every hand.
+            </p>
+          </div>
+          <a href="/api/episode" download="episode.md" id="episode-link"
+            >↓ Download episode notes</a
+          >
+        </aside>
+      </section>
+      <footer class="page-footer">
+        <span>♠ HOLD’EM LAB</span
+        ><span>Decisions recorded. Results reproducible.</span
+        ><span>Built for the game behind the game.</span>
+      </footer>
+    </main>
+    <input type="file" id="file" accept="application/json,.json" hidden />
+    <div id="notice" role="status" hidden></div>
+    <script src="app.js"></script>
+  </body>
+</html>

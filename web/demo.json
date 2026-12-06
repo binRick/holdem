@@ -1,0 +1,6607 @@
+{
+  "version": 1,
+  "title": "THE HOLD\u2019EM EXPERIMENT",
+  "demo": true,
+  "players": [
+    {
+      "name": "Claude",
+      "model": "scripted demo \u00b7 balanced",
+      "provider": "scripted-demo",
+      "effort": null,
+      "timeout_seconds": null
+    },
+    {
+      "name": "ChatGPT",
+      "model": "scripted demo \u00b7 aggressive",
+      "provider": "scripted-demo",
+      "effort": null,
+      "timeout_seconds": null
+    }
+  ],
+  "created": "2026-12-06T03:29:26.959183+00:00",
+  "big_blind": 20,
+  "starting_stack": 2000,
+  "requested_pairs": 6,
+  "hands": [
+    {
+      "number": 1,
+      "pair": 1,
+      "leg": 1,
+      "mapping": [
+        0,
+        1
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        -10,
+        10
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "5d",
+              "Jd"
+            ],
+            [
+              "2s",
+              "Ts"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            69.6,
+            30.4
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "5d",
+              "Jd"
+            ],
+            [
+              "2s",
+              "Ts"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            2010
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Won uncontested",
+          "net": [
+            -10,
+            10
+          ],
+          "equity": [
+            69.6,
+            30.4
+          ],
+          "caption": "ChatGPT wins 30 \u00b7 Won uncontested",
+          "event": {
+            "action": "fold",
+            "amount": 0,
+            "say": "The price is too high for this holding. I will preserve chips for a better spot.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        }
+      ],
+      "events": [
+        {
+          "action": "fold",
+          "amount": 0,
+          "say": "The price is too high for this holding. I will preserve chips for a better spot.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        }
+      ],
+      "deck_commitment": "0e8e711b007c17cff5bb719bf06fd4bc3a417a7d69a0640384d4893a8e90123c",
+      "deck": [
+        "Kc",
+        "7d",
+        "Jc",
+        "Ah",
+        "6s",
+        "3h",
+        "Qs",
+        "Qh",
+        "Ks",
+        "As",
+        "Js",
+        "Ad",
+        "3s",
+        "8h",
+        "4h",
+        "7h",
+        "6d",
+        "Td",
+        "3d",
+        "9d",
+        "8d",
+        "6c",
+        "4c",
+        "2h",
+        "Ac",
+        "Th",
+        "7c",
+        "Tc",
+        "2d",
+        "8s",
+        "Kh",
+        "2c",
+        "Jh",
+        "8c",
+        "Kd",
+        "5s",
+        "6h",
+        "Qd",
+        "9c",
+        "Qc",
+        "5c",
+        "9s",
+        "4d",
+        "5h",
+        "3c",
+        "9h",
+        "4s",
+        "7s",
+        "Jd",
+        "Ts",
+        "5d",
+        "2s"
+      ]
+    },
+    {
+      "number": 2,
+      "pair": 1,
+      "leg": 2,
+      "mapping": [
+        1,
+        0
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        10,
+        -10
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "5d",
+              "Jd"
+            ],
+            [
+              "2s",
+              "Ts"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            69.6,
+            30.4
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "5d",
+              "Jd"
+            ],
+            [
+              "2s",
+              "Ts"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            2010
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Won uncontested",
+          "net": [
+            -10,
+            10
+          ],
+          "equity": [
+            69.6,
+            30.4
+          ],
+          "caption": "Claude wins 30 \u00b7 Won uncontested",
+          "event": {
+            "action": "fold",
+            "amount": 0,
+            "say": "The price is too high for this holding. I will preserve chips for a better spot.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        }
+      ],
+      "events": [
+        {
+          "action": "fold",
+          "amount": 0,
+          "say": "The price is too high for this holding. I will preserve chips for a better spot.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        }
+      ],
+      "deck_commitment": "0e8e711b007c17cff5bb719bf06fd4bc3a417a7d69a0640384d4893a8e90123c",
+      "deck": [
+        "Kc",
+        "7d",
+        "Jc",
+        "Ah",
+        "6s",
+        "3h",
+        "Qs",
+        "Qh",
+        "Ks",
+        "As",
+        "Js",
+        "Ad",
+        "3s",
+        "8h",
+        "4h",
+        "7h",
+        "6d",
+        "Td",
+        "3d",
+        "9d",
+        "8d",
+        "6c",
+        "4c",
+        "2h",
+        "Ac",
+        "Th",
+        "7c",
+        "Tc",
+        "2d",
+        "8s",
+        "Kh",
+        "2c",
+        "Jh",
+        "8c",
+        "Kd",
+        "5s",
+        "6h",
+        "Qd",
+        "9c",
+        "Qc",
+        "5c",
+        "9s",
+        "4d",
+        "5h",
+        "3c",
+        "9h",
+        "4s",
+        "7s",
+        "Jd",
+        "Ts",
+        "5d",
+        "2s"
+      ]
+    },
+    {
+      "number": 3,
+      "pair": 2,
+      "leg": 1,
+      "mapping": [
+        0,
+        1
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        -2000,
+        2000
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            41.7,
+            58.3
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            20,
+            20
+          ],
+          "pot": 40,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            41.7,
+            58.3
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1954
+          ],
+          "bets": [
+            20,
+            46
+          ],
+          "pot": 66,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            41.7,
+            58.3
+          ],
+          "caption": "ChatGPT raises to 46",
+          "event": {
+            "action": "raise",
+            "amount": 46,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 40
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            82.9,
+            17.1
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 66
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            82.9,
+            17.1
+          ],
+          "caption": "ChatGPT checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 92
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d"
+          ],
+          "stacks": [
+            1895,
+            1954
+          ],
+          "bets": [
+            59,
+            0
+          ],
+          "pot": 151,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            82.9,
+            17.1
+          ],
+          "caption": "Claude raises to 59",
+          "event": {
+            "action": "raise",
+            "amount": 59,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 92
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d"
+          ],
+          "stacks": [
+            1895,
+            1797
+          ],
+          "bets": [
+            59,
+            157
+          ],
+          "pot": 308,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            82.9,
+            17.1
+          ],
+          "caption": "ChatGPT raises to 157",
+          "event": {
+            "action": "raise",
+            "amount": 157,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 151
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d"
+          ],
+          "stacks": [
+            1597,
+            1797
+          ],
+          "bets": [
+            357,
+            157
+          ],
+          "pot": 606,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            82.9,
+            17.1
+          ],
+          "caption": "Claude raises to 357",
+          "event": {
+            "action": "raise",
+            "amount": 357,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 308
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td"
+          ],
+          "stacks": [
+            1597,
+            1597
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 806,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            79.5,
+            20.5
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 606
+          },
+          "sequence": 8
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td"
+          ],
+          "stacks": [
+            1597,
+            1074
+          ],
+          "bets": [
+            0,
+            523
+          ],
+          "pot": 1329,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            79.5,
+            20.5
+          ],
+          "caption": "ChatGPT raises to 523",
+          "event": {
+            "action": "raise",
+            "amount": 523,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 806
+          },
+          "sequence": 9
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td",
+            "Ah"
+          ],
+          "stacks": [
+            1074,
+            1074
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 1852,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 1329
+          },
+          "sequence": 10
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td",
+            "Ah"
+          ],
+          "stacks": [
+            1074,
+            0
+          ],
+          "bets": [
+            0,
+            1074
+          ],
+          "pot": 2926,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT raises to 1,074",
+          "event": {
+            "action": "raise",
+            "amount": 1074,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 1852
+          },
+          "sequence": 11
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td",
+            "Ah"
+          ],
+          "stacks": [
+            0,
+            0
+          ],
+          "bets": [
+            1074,
+            1074
+          ],
+          "pot": 4000,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "All-in called. No more betting.",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 2926
+          },
+          "sequence": 12
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td",
+            "Ah"
+          ],
+          "stacks": [
+            0,
+            4000
+          ],
+          "bets": [
+            1074,
+            1074
+          ],
+          "pot": 4000,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Straight",
+          "net": [
+            -2000,
+            2000
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT wins 4,000 \u00b7 Straight",
+          "event": null,
+          "sequence": 13
+        }
+      ],
+      "events": [
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "raise",
+          "amount": 46,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 40
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 66
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 92
+        },
+        {
+          "action": "raise",
+          "amount": 59,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 92
+        },
+        {
+          "action": "raise",
+          "amount": 157,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 151
+        },
+        {
+          "action": "raise",
+          "amount": 357,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 308
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 606
+        },
+        {
+          "action": "raise",
+          "amount": 523,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 806
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 1329
+        },
+        {
+          "action": "raise",
+          "amount": 1074,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 1852
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 2926
+        }
+      ],
+      "deck_commitment": "41a5fd4499e752ae2fb88753377913d2eca36b65384cef9bf8473a3fbe9df213",
+      "deck": [
+        "7d",
+        "As",
+        "Ts",
+        "Qh",
+        "7s",
+        "3d",
+        "8c",
+        "9s",
+        "Ad",
+        "5c",
+        "8s",
+        "4c",
+        "9h",
+        "4h",
+        "9c",
+        "7h",
+        "2s",
+        "3h",
+        "2d",
+        "6d",
+        "Js",
+        "Ac",
+        "Kc",
+        "3s",
+        "Tc",
+        "Qs",
+        "8h",
+        "Th",
+        "5h",
+        "4d",
+        "7c",
+        "9d",
+        "6h",
+        "Jh",
+        "Jd",
+        "4s",
+        "6s",
+        "5s",
+        "2c",
+        "Kh",
+        "Ah",
+        "Ks",
+        "Td",
+        "6c",
+        "5d",
+        "Jc",
+        "Qc",
+        "2h",
+        "Qd",
+        "3c",
+        "8d",
+        "Kd"
+      ]
+    },
+    {
+      "number": 4,
+      "pair": 2,
+      "leg": 2,
+      "mapping": [
+        1,
+        0
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        241,
+        -241
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            41.7,
+            58.3
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            20,
+            20
+          ],
+          "pot": 40,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            41.7,
+            58.3
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d"
+          ],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 40,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            82.9,
+            17.1
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 40
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d"
+          ],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 40,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            82.9,
+            17.1
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 40
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d"
+          ],
+          "stacks": [
+            1954,
+            1980
+          ],
+          "bets": [
+            26,
+            0
+          ],
+          "pot": 66,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            82.9,
+            17.1
+          ],
+          "caption": "ChatGPT raises to 26",
+          "event": {
+            "action": "raise",
+            "amount": 26,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 40
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            79.5,
+            20.5
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 66
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            79.5,
+            20.5
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 92
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td"
+          ],
+          "stacks": [
+            1895,
+            1954
+          ],
+          "bets": [
+            59,
+            0
+          ],
+          "pot": 151,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            79.5,
+            20.5
+          ],
+          "caption": "ChatGPT raises to 59",
+          "event": {
+            "action": "raise",
+            "amount": 59,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 92
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td",
+            "Ah"
+          ],
+          "stacks": [
+            1895,
+            1895
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 210,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 151
+          },
+          "sequence": 8
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td",
+            "Ah"
+          ],
+          "stacks": [
+            1895,
+            1895
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 210,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 210
+          },
+          "sequence": 9
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td",
+            "Ah"
+          ],
+          "stacks": [
+            1759,
+            1895
+          ],
+          "bets": [
+            136,
+            0
+          ],
+          "pot": 346,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT raises to 136",
+          "event": {
+            "action": "raise",
+            "amount": 136,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 210
+          },
+          "sequence": 10
+        },
+        {
+          "holes": [
+            [
+              "8d",
+              "Qd"
+            ],
+            [
+              "Kd",
+              "3c"
+            ]
+          ],
+          "board": [
+            "Qc",
+            "Jc",
+            "5d",
+            "Td",
+            "Ah"
+          ],
+          "stacks": [
+            1759,
+            2241
+          ],
+          "bets": [
+            136,
+            136
+          ],
+          "pot": 482,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Straight",
+          "net": [
+            -241,
+            241
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude wins 482 \u00b7 Straight",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 346
+          },
+          "sequence": 11
+        }
+      ],
+      "events": [
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 40
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 40
+        },
+        {
+          "action": "raise",
+          "amount": 26,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 40
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 66
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 92
+        },
+        {
+          "action": "raise",
+          "amount": 59,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 92
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 151
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 210
+        },
+        {
+          "action": "raise",
+          "amount": 136,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 210
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 346
+        }
+      ],
+      "deck_commitment": "41a5fd4499e752ae2fb88753377913d2eca36b65384cef9bf8473a3fbe9df213",
+      "deck": [
+        "7d",
+        "As",
+        "Ts",
+        "Qh",
+        "7s",
+        "3d",
+        "8c",
+        "9s",
+        "Ad",
+        "5c",
+        "8s",
+        "4c",
+        "9h",
+        "4h",
+        "9c",
+        "7h",
+        "2s",
+        "3h",
+        "2d",
+        "6d",
+        "Js",
+        "Ac",
+        "Kc",
+        "3s",
+        "Tc",
+        "Qs",
+        "8h",
+        "Th",
+        "5h",
+        "4d",
+        "7c",
+        "9d",
+        "6h",
+        "Jh",
+        "Jd",
+        "4s",
+        "6s",
+        "5s",
+        "2c",
+        "Kh",
+        "Ah",
+        "Ks",
+        "Td",
+        "6c",
+        "5d",
+        "Jc",
+        "Qc",
+        "2h",
+        "Qd",
+        "3c",
+        "8d",
+        "Kd"
+      ]
+    },
+    {
+      "number": 5,
+      "pair": 3,
+      "leg": 1,
+      "mapping": [
+        0,
+        1
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        -1071,
+        1071
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            60.2,
+            39.8
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            20,
+            20
+          ],
+          "pot": 40,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            60.2,
+            39.8
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1954
+          ],
+          "bets": [
+            20,
+            46
+          ],
+          "pot": 66,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            60.2,
+            39.8
+          ],
+          "caption": "ChatGPT raises to 46",
+          "event": {
+            "action": "raise",
+            "amount": 46,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 40
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            14.6,
+            85.4
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 66
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c"
+          ],
+          "stacks": [
+            1954,
+            1895
+          ],
+          "bets": [
+            0,
+            59
+          ],
+          "pot": 151,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            14.6,
+            85.4
+          ],
+          "caption": "ChatGPT raises to 59",
+          "event": {
+            "action": "raise",
+            "amount": 59,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 92
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c"
+          ],
+          "stacks": [
+            1797,
+            1895
+          ],
+          "bets": [
+            157,
+            59
+          ],
+          "pot": 308,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            14.6,
+            85.4
+          ],
+          "caption": "Claude raises to 157",
+          "event": {
+            "action": "raise",
+            "amount": 157,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 151
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c"
+          ],
+          "stacks": [
+            1797,
+            1797
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 406,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            6.8,
+            93.2
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 308
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c"
+          ],
+          "stacks": [
+            1797,
+            1534
+          ],
+          "bets": [
+            0,
+            263
+          ],
+          "pot": 669,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            6.8,
+            93.2
+          ],
+          "caption": "ChatGPT raises to 263",
+          "event": {
+            "action": "raise",
+            "amount": 263,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 406
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c",
+            "Td"
+          ],
+          "stacks": [
+            1534,
+            1534
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 932,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 669
+          },
+          "sequence": 8
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c",
+            "Td"
+          ],
+          "stacks": [
+            1534,
+            929
+          ],
+          "bets": [
+            0,
+            605
+          ],
+          "pot": 1537,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT raises to 605",
+          "event": {
+            "action": "raise",
+            "amount": 605,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 932
+          },
+          "sequence": 9
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c",
+            "Td"
+          ],
+          "stacks": [
+            929,
+            3071
+          ],
+          "bets": [
+            605,
+            605
+          ],
+          "pot": 2142,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Two pair",
+          "net": [
+            -1071,
+            1071
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT wins 2,142 \u00b7 Two pair",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 1537
+          },
+          "sequence": 10
+        }
+      ],
+      "events": [
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "raise",
+          "amount": 46,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 40
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 66
+        },
+        {
+          "action": "raise",
+          "amount": 59,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 92
+        },
+        {
+          "action": "raise",
+          "amount": 157,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 151
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 308
+        },
+        {
+          "action": "raise",
+          "amount": 263,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 406
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 669
+        },
+        {
+          "action": "raise",
+          "amount": 605,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 932
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 1537
+        }
+      ],
+      "deck_commitment": "9898ff95d6341878f54f739676bc251a36b7409fc727a77a8795f04377beddef",
+      "deck": [
+        "5d",
+        "Qc",
+        "Qh",
+        "3d",
+        "Tc",
+        "4s",
+        "2c",
+        "8s",
+        "As",
+        "9c",
+        "4h",
+        "2h",
+        "Kd",
+        "Kc",
+        "5c",
+        "2s",
+        "Ac",
+        "Jh",
+        "6s",
+        "3c",
+        "Ks",
+        "4d",
+        "6h",
+        "Jd",
+        "Ah",
+        "6c",
+        "7h",
+        "7s",
+        "Ad",
+        "9h",
+        "Js",
+        "9d",
+        "8d",
+        "5s",
+        "Th",
+        "6d",
+        "3s",
+        "Jc",
+        "9s",
+        "8h",
+        "Td",
+        "2d",
+        "7c",
+        "3h",
+        "4c",
+        "7d",
+        "Qd",
+        "Ts",
+        "Kh",
+        "8c",
+        "5h",
+        "Qs"
+      ]
+    },
+    {
+      "number": 6,
+      "pair": 3,
+      "leg": 2,
+      "mapping": [
+        1,
+        0
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        241,
+        -241
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            60.2,
+            39.8
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            20,
+            20
+          ],
+          "pot": 40,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            60.2,
+            39.8
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1954
+          ],
+          "bets": [
+            20,
+            46
+          ],
+          "pot": 66,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            60.2,
+            39.8
+          ],
+          "caption": "Claude raises to 46",
+          "event": {
+            "action": "raise",
+            "amount": 46,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 40
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            14.6,
+            85.4
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 66
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            14.6,
+            85.4
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 92
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            6.8,
+            93.2
+          ],
+          "caption": "ChatGPT checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 92
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            6.8,
+            93.2
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 92
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c"
+          ],
+          "stacks": [
+            1895,
+            1954
+          ],
+          "bets": [
+            59,
+            0
+          ],
+          "pot": 151,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            6.8,
+            93.2
+          ],
+          "caption": "ChatGPT raises to 59",
+          "event": {
+            "action": "raise",
+            "amount": 59,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 92
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c",
+            "Td"
+          ],
+          "stacks": [
+            1895,
+            1895
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 210,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 151
+          },
+          "sequence": 8
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c",
+            "Td"
+          ],
+          "stacks": [
+            1895,
+            1759
+          ],
+          "bets": [
+            0,
+            136
+          ],
+          "pot": 346,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude raises to 136",
+          "event": {
+            "action": "raise",
+            "amount": 136,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 210
+          },
+          "sequence": 9
+        },
+        {
+          "holes": [
+            [
+              "5h",
+              "Kh"
+            ],
+            [
+              "Qs",
+              "8c"
+            ]
+          ],
+          "board": [
+            "Qd",
+            "7d",
+            "4c",
+            "7c",
+            "Td"
+          ],
+          "stacks": [
+            1759,
+            2241
+          ],
+          "bets": [
+            136,
+            136
+          ],
+          "pot": 482,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Two pair",
+          "net": [
+            -241,
+            241
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude wins 482 \u00b7 Two pair",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 346
+          },
+          "sequence": 10
+        }
+      ],
+      "events": [
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "raise",
+          "amount": 46,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 40
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 66
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 92
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 92
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 92
+        },
+        {
+          "action": "raise",
+          "amount": 59,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 92
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 151
+        },
+        {
+          "action": "raise",
+          "amount": 136,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 210
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 346
+        }
+      ],
+      "deck_commitment": "9898ff95d6341878f54f739676bc251a36b7409fc727a77a8795f04377beddef",
+      "deck": [
+        "5d",
+        "Qc",
+        "Qh",
+        "3d",
+        "Tc",
+        "4s",
+        "2c",
+        "8s",
+        "As",
+        "9c",
+        "4h",
+        "2h",
+        "Kd",
+        "Kc",
+        "5c",
+        "2s",
+        "Ac",
+        "Jh",
+        "6s",
+        "3c",
+        "Ks",
+        "4d",
+        "6h",
+        "Jd",
+        "Ah",
+        "6c",
+        "7h",
+        "7s",
+        "Ad",
+        "9h",
+        "Js",
+        "9d",
+        "8d",
+        "5s",
+        "Th",
+        "6d",
+        "3s",
+        "Jc",
+        "9s",
+        "8h",
+        "Td",
+        "2d",
+        "7c",
+        "3h",
+        "4c",
+        "7d",
+        "Qd",
+        "Ts",
+        "Kh",
+        "8c",
+        "5h",
+        "Qs"
+      ]
+    },
+    {
+      "number": 7,
+      "pair": 4,
+      "leg": 1,
+      "mapping": [
+        0,
+        1
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        -2000,
+        2000
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            59.6,
+            40.4
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1960,
+            1980
+          ],
+          "bets": [
+            40,
+            20
+          ],
+          "pot": 60,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            59.6,
+            40.4
+          ],
+          "caption": "Claude raises to 40",
+          "event": {
+            "action": "raise",
+            "amount": 40,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1960,
+            1921
+          ],
+          "bets": [
+            40,
+            79
+          ],
+          "pot": 119,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            59.6,
+            40.4
+          ],
+          "caption": "ChatGPT raises to 79",
+          "event": {
+            "action": "raise",
+            "amount": 79,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 60
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc"
+          ],
+          "stacks": [
+            1921,
+            1921
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 158,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            10.4,
+            89.6
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 119
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc"
+          ],
+          "stacks": [
+            1921,
+            1921
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 158,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            10.4,
+            89.6
+          ],
+          "caption": "ChatGPT checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 158
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd"
+          ],
+          "stacks": [
+            1921,
+            1921
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 158,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 158
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd"
+          ],
+          "stacks": [
+            1921,
+            1819
+          ],
+          "bets": [
+            0,
+            102
+          ],
+          "pot": 260,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT raises to 102",
+          "event": {
+            "action": "raise",
+            "amount": 102,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 158
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            1819,
+            1819
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 362,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 260
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            1819,
+            1584
+          ],
+          "bets": [
+            0,
+            235
+          ],
+          "pot": 597,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT raises to 235",
+          "event": {
+            "action": "raise",
+            "amount": 235,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 362
+          },
+          "sequence": 8
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            1196,
+            1584
+          ],
+          "bets": [
+            623,
+            235
+          ],
+          "pot": 1220,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude raises to 623",
+          "event": {
+            "action": "raise",
+            "amount": 623,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 597
+          },
+          "sequence": 9
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            1196,
+            403
+          ],
+          "bets": [
+            623,
+            1416
+          ],
+          "pot": 2401,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT raises to 1,416",
+          "event": {
+            "action": "raise",
+            "amount": 1416,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 1220
+          },
+          "sequence": 10
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            0,
+            403
+          ],
+          "bets": [
+            1819,
+            1416
+          ],
+          "pot": 3597,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude raises to 1,819",
+          "event": {
+            "action": "raise",
+            "amount": 1819,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 2401
+          },
+          "sequence": 11
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            0,
+            0
+          ],
+          "bets": [
+            1819,
+            1819
+          ],
+          "pot": 4000,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "All-in called. No more betting.",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 3597
+          },
+          "sequence": 12
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            0,
+            4000
+          ],
+          "bets": [
+            1819,
+            1819
+          ],
+          "pot": 4000,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Three of a kind",
+          "net": [
+            -2000,
+            2000
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT wins 4,000 \u00b7 Three of a kind",
+          "event": null,
+          "sequence": 13
+        }
+      ],
+      "events": [
+        {
+          "action": "raise",
+          "amount": 40,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "raise",
+          "amount": 79,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 60
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 119
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 158
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 158
+        },
+        {
+          "action": "raise",
+          "amount": 102,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 158
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 260
+        },
+        {
+          "action": "raise",
+          "amount": 235,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 362
+        },
+        {
+          "action": "raise",
+          "amount": 623,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 597
+        },
+        {
+          "action": "raise",
+          "amount": 1416,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 1220
+        },
+        {
+          "action": "raise",
+          "amount": 1819,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 2401
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 3597
+        }
+      ],
+      "deck_commitment": "c96fa5e3b51a26a3620f6ad5e546c880ac7130575b65bfa6557acbfb2c454c32",
+      "deck": [
+        "8s",
+        "Kd",
+        "Ah",
+        "5d",
+        "2c",
+        "3d",
+        "9c",
+        "4h",
+        "3c",
+        "Jd",
+        "Kc",
+        "2d",
+        "5s",
+        "Th",
+        "Ad",
+        "8d",
+        "4c",
+        "Td",
+        "Jh",
+        "6s",
+        "8h",
+        "7c",
+        "6d",
+        "2s",
+        "Ts",
+        "6c",
+        "Ac",
+        "6h",
+        "Kh",
+        "Js",
+        "4d",
+        "9d",
+        "7h",
+        "Qs",
+        "9h",
+        "7s",
+        "5h",
+        "4s",
+        "7d",
+        "Ks",
+        "5c",
+        "Jc",
+        "Qd",
+        "3h",
+        "Qc",
+        "8c",
+        "2h",
+        "3s",
+        "As",
+        "Qh",
+        "9s",
+        "Tc"
+      ]
+    },
+    {
+      "number": 8,
+      "pair": 4,
+      "leg": 2,
+      "mapping": [
+        1,
+        0
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        202,
+        -202
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            59.6,
+            40.4
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            20,
+            20
+          ],
+          "pot": 40,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            59.6,
+            40.4
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc"
+          ],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 40,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            10.4,
+            89.6
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 40
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc"
+          ],
+          "stacks": [
+            1980,
+            1954
+          ],
+          "bets": [
+            0,
+            26
+          ],
+          "pot": 66,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            10.4,
+            89.6
+          ],
+          "caption": "Claude raises to 26",
+          "event": {
+            "action": "raise",
+            "amount": 26,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 40
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc"
+          ],
+          "stacks": [
+            1912,
+            1954
+          ],
+          "bets": [
+            68,
+            26
+          ],
+          "pot": 134,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            10.4,
+            89.6
+          ],
+          "caption": "ChatGPT raises to 68",
+          "event": {
+            "action": "raise",
+            "amount": 68,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 66
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd"
+          ],
+          "stacks": [
+            1912,
+            1912
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 176,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 134
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd"
+          ],
+          "stacks": [
+            1912,
+            1912
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 176,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 176
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            1912,
+            1912
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 176,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "ChatGPT checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 176
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            1912,
+            1798
+          ],
+          "bets": [
+            0,
+            114
+          ],
+          "pot": 290,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude raises to 114",
+          "event": {
+            "action": "raise",
+            "amount": 114,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 176
+          },
+          "sequence": 8
+        },
+        {
+          "holes": [
+            [
+              "9s",
+              "As"
+            ],
+            [
+              "Tc",
+              "Qh"
+            ]
+          ],
+          "board": [
+            "2h",
+            "8c",
+            "Qc",
+            "Qd",
+            "5c"
+          ],
+          "stacks": [
+            1798,
+            2202
+          ],
+          "bets": [
+            114,
+            114
+          ],
+          "pot": 404,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Three of a kind",
+          "net": [
+            -202,
+            202
+          ],
+          "equity": [
+            0.0,
+            100.0
+          ],
+          "caption": "Claude wins 404 \u00b7 Three of a kind",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 290
+          },
+          "sequence": 9
+        }
+      ],
+      "events": [
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 40
+        },
+        {
+          "action": "raise",
+          "amount": 26,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 40
+        },
+        {
+          "action": "raise",
+          "amount": 68,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 66
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 134
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 176
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 176
+        },
+        {
+          "action": "raise",
+          "amount": 114,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 176
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 290
+        }
+      ],
+      "deck_commitment": "c96fa5e3b51a26a3620f6ad5e546c880ac7130575b65bfa6557acbfb2c454c32",
+      "deck": [
+        "8s",
+        "Kd",
+        "Ah",
+        "5d",
+        "2c",
+        "3d",
+        "9c",
+        "4h",
+        "3c",
+        "Jd",
+        "Kc",
+        "2d",
+        "5s",
+        "Th",
+        "Ad",
+        "8d",
+        "4c",
+        "Td",
+        "Jh",
+        "6s",
+        "8h",
+        "7c",
+        "6d",
+        "2s",
+        "Ts",
+        "6c",
+        "Ac",
+        "6h",
+        "Kh",
+        "Js",
+        "4d",
+        "9d",
+        "7h",
+        "Qs",
+        "9h",
+        "7s",
+        "5h",
+        "4s",
+        "7d",
+        "Ks",
+        "5c",
+        "Jc",
+        "Qd",
+        "3h",
+        "Qc",
+        "8c",
+        "2h",
+        "3s",
+        "As",
+        "Qh",
+        "9s",
+        "Tc"
+      ]
+    },
+    {
+      "number": 9,
+      "pair": 5,
+      "leg": 1,
+      "mapping": [
+        0,
+        1
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        -10,
+        10
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "5d",
+              "7s"
+            ],
+            [
+              "7h",
+              "Qs"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            25.4,
+            74.6
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "5d",
+              "7s"
+            ],
+            [
+              "7h",
+              "Qs"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            2010
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Won uncontested",
+          "net": [
+            -10,
+            10
+          ],
+          "equity": [
+            25.4,
+            74.6
+          ],
+          "caption": "ChatGPT wins 30 \u00b7 Won uncontested",
+          "event": {
+            "action": "fold",
+            "amount": 0,
+            "say": "The price is too high for this holding. I will preserve chips for a better spot.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        }
+      ],
+      "events": [
+        {
+          "action": "fold",
+          "amount": 0,
+          "say": "The price is too high for this holding. I will preserve chips for a better spot.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        }
+      ],
+      "deck_commitment": "4bedf0211cc58148a7c99e7583c4a57b2afe8a646a41dc7f428cd8d1d45e1af6",
+      "deck": [
+        "Js",
+        "2s",
+        "Jc",
+        "Ts",
+        "Ac",
+        "3s",
+        "8d",
+        "4c",
+        "8c",
+        "3c",
+        "Qh",
+        "9c",
+        "4d",
+        "Ad",
+        "5c",
+        "3h",
+        "Th",
+        "6c",
+        "Ah",
+        "Qc",
+        "Kd",
+        "3d",
+        "As",
+        "7c",
+        "4h",
+        "2d",
+        "2h",
+        "Qd",
+        "6s",
+        "5s",
+        "Tc",
+        "9h",
+        "Jd",
+        "8h",
+        "9s",
+        "5h",
+        "6d",
+        "9d",
+        "Ks",
+        "Jh",
+        "6h",
+        "2c",
+        "Kh",
+        "Kc",
+        "4s",
+        "Td",
+        "7d",
+        "8s",
+        "7s",
+        "Qs",
+        "5d",
+        "7h"
+      ]
+    },
+    {
+      "number": 10,
+      "pair": 5,
+      "leg": 2,
+      "mapping": [
+        1,
+        0
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        10,
+        -10
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "5d",
+              "7s"
+            ],
+            [
+              "7h",
+              "Qs"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            25.4,
+            74.6
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "5d",
+              "7s"
+            ],
+            [
+              "7h",
+              "Qs"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            2010
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 1,
+          "result": "Won uncontested",
+          "net": [
+            -10,
+            10
+          ],
+          "equity": [
+            25.4,
+            74.6
+          ],
+          "caption": "Claude wins 30 \u00b7 Won uncontested",
+          "event": {
+            "action": "fold",
+            "amount": 0,
+            "say": "The price is too high for this holding. I will preserve chips for a better spot.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        }
+      ],
+      "events": [
+        {
+          "action": "fold",
+          "amount": 0,
+          "say": "The price is too high for this holding. I will preserve chips for a better spot.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        }
+      ],
+      "deck_commitment": "4bedf0211cc58148a7c99e7583c4a57b2afe8a646a41dc7f428cd8d1d45e1af6",
+      "deck": [
+        "Js",
+        "2s",
+        "Jc",
+        "Ts",
+        "Ac",
+        "3s",
+        "8d",
+        "4c",
+        "8c",
+        "3c",
+        "Qh",
+        "9c",
+        "4d",
+        "Ad",
+        "5c",
+        "3h",
+        "Th",
+        "6c",
+        "Ah",
+        "Qc",
+        "Kd",
+        "3d",
+        "As",
+        "7c",
+        "4h",
+        "2d",
+        "2h",
+        "Qd",
+        "6s",
+        "5s",
+        "Tc",
+        "9h",
+        "Jd",
+        "8h",
+        "9s",
+        "5h",
+        "6d",
+        "9d",
+        "Ks",
+        "Jh",
+        "6h",
+        "2c",
+        "Kh",
+        "Kc",
+        "4s",
+        "Td",
+        "7d",
+        "8s",
+        "7s",
+        "Qs",
+        "5d",
+        "7h"
+      ]
+    },
+    {
+      "number": 11,
+      "pair": 6,
+      "leg": 1,
+      "mapping": [
+        0,
+        1
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        241,
+        -241
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            37.1,
+            62.9
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            20,
+            20
+          ],
+          "pot": 40,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            37.1,
+            62.9
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s"
+          ],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 40,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            19.4,
+            80.6
+          ],
+          "caption": "ChatGPT checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 40
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s"
+          ],
+          "stacks": [
+            1980,
+            1954
+          ],
+          "bets": [
+            0,
+            26
+          ],
+          "pot": 66,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            19.4,
+            80.6
+          ],
+          "caption": "ChatGPT raises to 26",
+          "event": {
+            "action": "raise",
+            "amount": 26,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 40
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            77.3,
+            22.7
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 66
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d"
+          ],
+          "stacks": [
+            1954,
+            1895
+          ],
+          "bets": [
+            0,
+            59
+          ],
+          "pot": 151,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            77.3,
+            22.7
+          ],
+          "caption": "ChatGPT raises to 59",
+          "event": {
+            "action": "raise",
+            "amount": 59,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 92
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d",
+            "3s"
+          ],
+          "stacks": [
+            1895,
+            1895
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 210,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            100.0,
+            0.0
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 151
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d",
+            "3s"
+          ],
+          "stacks": [
+            1895,
+            1759
+          ],
+          "bets": [
+            0,
+            136
+          ],
+          "pot": 346,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            100.0,
+            0.0
+          ],
+          "caption": "ChatGPT raises to 136",
+          "event": {
+            "action": "raise",
+            "amount": 136,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 210
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d",
+            "3s"
+          ],
+          "stacks": [
+            2241,
+            1759
+          ],
+          "bets": [
+            136,
+            136
+          ],
+          "pot": 482,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 0,
+          "result": "Full house",
+          "net": [
+            241,
+            -241
+          ],
+          "equity": [
+            100.0,
+            0.0
+          ],
+          "caption": "Claude wins 482 \u00b7 Full house",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 346
+          },
+          "sequence": 8
+        }
+      ],
+      "events": [
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 40
+        },
+        {
+          "action": "raise",
+          "amount": 26,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 40
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 66
+        },
+        {
+          "action": "raise",
+          "amount": 59,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 92
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 151
+        },
+        {
+          "action": "raise",
+          "amount": 136,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 210
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 346
+        }
+      ],
+      "deck_commitment": "6f9bcbd4a2e380721cb4f4d47ecc489e2fafdac7f8bad0278a5e1acd4f9e59d9",
+      "deck": [
+        "Jh",
+        "Jc",
+        "Qh",
+        "As",
+        "8h",
+        "5d",
+        "Qd",
+        "Ah",
+        "Ad",
+        "Th",
+        "3h",
+        "2h",
+        "6c",
+        "Jd",
+        "7c",
+        "2c",
+        "Kd",
+        "9h",
+        "5h",
+        "7d",
+        "8s",
+        "8d",
+        "Td",
+        "Qs",
+        "7h",
+        "Ts",
+        "2d",
+        "Ks",
+        "6d",
+        "8c",
+        "4d",
+        "7s",
+        "9d",
+        "9c",
+        "Tc",
+        "5c",
+        "Js",
+        "5s",
+        "6h",
+        "4c",
+        "3s",
+        "6s",
+        "3d",
+        "Kc",
+        "4s",
+        "2s",
+        "4h",
+        "Kh",
+        "Qc",
+        "Ac",
+        "3c",
+        "9s"
+      ]
+    },
+    {
+      "number": 12,
+      "pair": 6,
+      "leg": 2,
+      "mapping": [
+        1,
+        0
+      ],
+      "complete": true,
+      "runout_frames": true,
+      "deal_order": "big-blind-first",
+      "profit": [
+        -105,
+        105
+      ],
+      "frames": [
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1990,
+            1980
+          ],
+          "bets": [
+            10,
+            20
+          ],
+          "pot": 30,
+          "street": "preflop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            37.1,
+            62.9
+          ],
+          "caption": "Blinds posted. The button acts first before the flop.",
+          "event": null,
+          "sequence": 0
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            20,
+            20
+          ],
+          "pot": 40,
+          "street": "preflop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            37.1,
+            62.9
+          ],
+          "caption": "ChatGPT calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 30
+          },
+          "sequence": 1
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s"
+          ],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 40,
+          "street": "flop",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            19.4,
+            80.6
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "preflop",
+            "pot_before": 40
+          },
+          "sequence": 2
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s"
+          ],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 40,
+          "street": "flop",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            19.4,
+            80.6
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 40
+          },
+          "sequence": 3
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d"
+          ],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 40,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            77.3,
+            22.7
+          ],
+          "caption": "ChatGPT checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "flop",
+            "pot_before": 40
+          },
+          "sequence": 4
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d"
+          ],
+          "stacks": [
+            1980,
+            1980
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 40,
+          "street": "turn",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            77.3,
+            22.7
+          ],
+          "caption": "Claude checks",
+          "event": {
+            "action": "check",
+            "amount": 0,
+            "say": "I can see another card without putting more chips at risk.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 40
+          },
+          "sequence": 5
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d"
+          ],
+          "stacks": [
+            1954,
+            1980
+          ],
+          "bets": [
+            26,
+            0
+          ],
+          "pot": 66,
+          "street": "turn",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            77.3,
+            22.7
+          ],
+          "caption": "ChatGPT raises to 26",
+          "event": {
+            "action": "raise",
+            "amount": 26,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 40
+          },
+          "sequence": 6
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d",
+            "3s"
+          ],
+          "stacks": [
+            1954,
+            1954
+          ],
+          "bets": [
+            0,
+            0
+          ],
+          "pot": 92,
+          "street": "river",
+          "button": 0,
+          "actor": 1,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            100.0,
+            0.0
+          ],
+          "caption": "Claude calls",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "turn",
+            "pot_before": 66
+          },
+          "sequence": 7
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d",
+            "3s"
+          ],
+          "stacks": [
+            1954,
+            1895
+          ],
+          "bets": [
+            0,
+            59
+          ],
+          "pot": 151,
+          "street": "river",
+          "button": 0,
+          "actor": 0,
+          "done": false,
+          "winner": null,
+          "result": "",
+          "net": [
+            0,
+            0
+          ],
+          "equity": [
+            100.0,
+            0.0
+          ],
+          "caption": "Claude raises to 59",
+          "event": {
+            "action": "raise",
+            "amount": 59,
+            "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+            "seat": 1,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 92
+          },
+          "sequence": 8
+        },
+        {
+          "holes": [
+            [
+              "3c",
+              "Qc"
+            ],
+            [
+              "9s",
+              "Ac"
+            ]
+          ],
+          "board": [
+            "4h",
+            "2s",
+            "4s",
+            "3d",
+            "3s"
+          ],
+          "stacks": [
+            2105,
+            1895
+          ],
+          "bets": [
+            59,
+            59
+          ],
+          "pot": 210,
+          "street": "river",
+          "button": 0,
+          "actor": null,
+          "done": true,
+          "winner": 0,
+          "result": "Full house",
+          "net": [
+            105,
+            -105
+          ],
+          "equity": [
+            100.0,
+            0.0
+          ],
+          "caption": "ChatGPT wins 210 \u00b7 Full house",
+          "event": {
+            "action": "call",
+            "amount": 0,
+            "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+            "seat": 0,
+            "seconds": 0.0,
+            "street": "river",
+            "pot_before": 151
+          },
+          "sequence": 9
+        }
+      ],
+      "events": [
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 30
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "preflop",
+          "pot_before": 40
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 40
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "flop",
+          "pot_before": 40
+        },
+        {
+          "action": "check",
+          "amount": 0,
+          "say": "I can see another card without putting more chips at risk.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 40
+        },
+        {
+          "action": "raise",
+          "amount": 26,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 40
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "turn",
+          "pot_before": 66
+        },
+        {
+          "action": "raise",
+          "amount": 59,
+          "say": "A measured bet puts pressure on weaker hands and builds the pot when I am ahead.",
+          "seat": 1,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 92
+        },
+        {
+          "action": "call",
+          "amount": 0,
+          "say": "The price leaves room for weaker hands in the opponent's range. I will continue.",
+          "seat": 0,
+          "seconds": 0.0,
+          "street": "river",
+          "pot_before": 151
+        }
+      ],
+      "deck_commitment": "6f9bcbd4a2e380721cb4f4d47ecc489e2fafdac7f8bad0278a5e1acd4f9e59d9",
+      "deck": [
+        "Jh",
+        "Jc",
+        "Qh",
+        "As",
+        "8h",
+        "5d",
+        "Qd",
+        "Ah",
+        "Ad",
+        "Th",
+        "3h",
+        "2h",
+        "6c",
+        "Jd",
+        "7c",
+        "2c",
+        "Kd",
+        "9h",
+        "5h",
+        "7d",
+        "8s",
+        "8d",
+        "Td",
+        "Qs",
+        "7h",
+        "Ts",
+        "2d",
+        "Ks",
+        "6d",
+        "8c",
+        "4d",
+        "7s",
+        "9d",
+        "9c",
+        "Tc",
+        "5c",
+        "Js",
+        "5s",
+        "6h",
+        "4c",
+        "3s",
+        "6s",
+        "3d",
+        "Kc",
+        "4s",
+        "2s",
+        "4h",
+        "Kh",
+        "Qc",
+        "Ac",
+        "3c",
+        "9s"
+      ]
+    }
+  ],
+  "status": "complete",
+  "score": {
+    "pairs": 6,
+    "bb100": -1771.3,
+    "interval": null,
+    "profit": [
+      -4251,
+      4251
+    ]
+  },
+  "seed": 5
+}
