@@ -21,6 +21,18 @@ characters); it is not sent to your opponent. Do not provide private chain of th
 """
 
 
+REPLY_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "properties": {
+        "action": {"type": "string", "enum": ["fold", "check", "call", "raise"]},
+        "amount": {"type": "integer"},
+        "say": {"type": "string", "maxLength": 240},
+    },
+    "required": ["action", "amount", "say"],
+}
+
+
 class PlayerError(RuntimeError):
     pass
 
@@ -118,6 +130,8 @@ class CLIPlayer:
         # memory of the other half of a duplicate deal. This is not an OS security boundary.
         with tempfile.TemporaryDirectory(prefix="holdem-player-") as folder:
             output = Path(folder) / "answer.txt"
+            schema = Path(folder) / "reply.schema.json"
+            schema.write_text(json.dumps(REPLY_SCHEMA))
             if self.provider == "codex":
                 cmd = [
                     "codex",
@@ -125,6 +139,8 @@ class CLIPlayer:
                     "--ignore-user-config",
                     "--ephemeral",
                     "--json",
+                    "--output-schema",
+                    str(schema),
                     "--skip-git-repo-check",
                     "-s",
                     "read-only",
@@ -158,8 +174,10 @@ class CLIPlayer:
                     "",
                     "--disable-slash-commands",
                     "--no-session-persistence",
+                    "--json-schema",
+                    json.dumps(REPLY_SCHEMA),
                     "--output-format",
-                    "text",
+                    "json",
                 ]
             start = time.monotonic()
             try:
@@ -218,4 +236,18 @@ class CLIPlayer:
                 if self.provider == "codex" and output.exists()
                 else stdout
             )
+            if self.provider == "claude":
+                try:
+                    envelope = json.loads(raw)
+                    if envelope.get("is_error"):
+                        raise PlayerError(
+                            f"Claude structured response failed: {envelope.get('result')}"
+                        )
+                    if "structured_output" not in envelope:
+                        raise PlayerError(
+                            "Claude returned no validated structured output"
+                        )
+                    raw = json.dumps(envelope["structured_output"])
+                except (ValueError, TypeError) as e:
+                    raise PlayerError(f"Invalid Claude response envelope: {e}") from e
             return parse_reply(raw), elapsed

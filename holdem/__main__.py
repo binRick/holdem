@@ -29,7 +29,7 @@ def main():
             p.add_argument("--effort", choices=["low", "medium", "high"], default="low")
             p.add_argument("--timeout", type=float, default=90)
     p = sub.add_parser("campaign", help="Run the predeclared 30-pair, three-seed pilot")
-    p.add_argument("--out", type=Path, default=Path("runs/pilot-001"))
+    p.add_argument("--out", type=Path, default=Path("runs/pilot-002"))
     p.add_argument("--claude-model", required=True)
     p.add_argument("--codex-model", required=True)
     p.add_argument("--resume", action="store_true")
